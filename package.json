@@ -1,0 +1,55 @@
+{
+  "name": "catalog-md",
+  "version": "0.1.0",
+  "description": "Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "catalog-md": "cli/catalog-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "catalog",
+    "line-sheet",
+    "lookbook",
+    "wholesale",
+    "price-list",
+    "order-form",
+    "csv",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/catalog-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/catalog-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/catalog-md/issues"
+  },
+  "license": "MIT"
+}

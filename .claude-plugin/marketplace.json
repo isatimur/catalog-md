@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "catalog-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF. Install via /plugin marketplace add isatimur/catalog-md or npx skills add isatimur/catalog-md.",
+  "plugins": [
+    {
+      "name": "catalog-md",
+      "source": "./",
+      "description": "catalog-md skill: products CSV + brand JSON → validate → theme previews → a print-ready line sheet, lookbook, price list or order form.",
+      "homepage": "https://isatimur.github.io/catalog-md/",
+      "license": "MIT",
+      "keywords": ["catalog", "line-sheet", "lookbook", "wholesale", "price-list", "order-form", "print", "pdf", "agent-skill"]
+    }
+  ]
+}

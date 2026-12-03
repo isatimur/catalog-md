@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>catalog-md social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #e8e9e4; color: #131511; font-family: "Bricolage Grotesque", "Arial Narrow", sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 24px/1 "IBM Plex Mono", ui-monospace, monospace; display: flex; align-items: center; gap: 12px; }
+  .mark { display: inline-grid; grid-template-columns: 12px 12px; gap: 3px; }
+  .mark i { width: 12px; height: 12px; border-radius: 50%; background: #3d6f87; }
+  .mark i:nth-child(2) { background: #e2341d; } .mark i:nth-child(3) { background: #c6f432; } .mark i:nth-child(4) { background: #131511; }
+  h1 { font-weight: 700; font-size: 86px; line-height: .92; letter-spacing: -.012em; font-variation-settings: "opsz" 96, "wdth" 75; font-stretch: 75%; }
+  p { font-size: 28px; line-height: 1.28; color: #474c45; max-width: 520px; }
+  .tags { font: 500 18px/1 "IBM Plex Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 1.5px solid #131511; padding: 8px 12px; border-radius: 999px; }
+  .shot { position: absolute; box-shadow: 0 2px 4px rgba(0,0,0,.1), 0 26px 50px rgba(0,0,0,.24); }
+  .a { width: 250px; left: 660px; top: 70px; transform: rotate(-4deg); }
+  .b { width: 470px; right: 40px; top: 40px; transform: rotate(3deg); }
+  .c { width: 520px; right: 70px; bottom: 36px; transform: rotate(-1.5deg); }
+  .crop { position: absolute; width: 26px; height: 26px; border: 0 solid #131511; }
+  .crop.tl { left: 28px; top: 28px; border-left-width: 1.5px; border-top-width: 1.5px; }
+  .crop.br { right: 28px; bottom: 28px; border-right-width: 1.5px; border-bottom-width: 1.5px; }
+</style>
+</head>
+<body>
+  <div class="crop tl"></div><div class="crop br"></div>
+  <div class="copy">
+    <div class="name"><span class="mark"><i></i><i></i><i></i><i></i></span>catalog-md</div>
+    <h1>Your product sheet, as a catalog.</h1>
+    <p>Line sheets, lookbooks, price lists and order forms from one spreadsheet.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>5 themes</span></div>
+  </div>
+  <img class="shot a" src="../../site/shots/noir-cover.jpg" alt="">
+  <img class="shot b" src="../../site/shots/fjord-cover.jpg" alt="">
+  <img class="shot c" src="../../site/shots/circuit-page.jpg" alt="">
+</body>
+</html>

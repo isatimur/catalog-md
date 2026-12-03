@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Catalog",
+      "description": "Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF.",
+      "skills": ["catalog-md"]
+    }
+  ]
+}

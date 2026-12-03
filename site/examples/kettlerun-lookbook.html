@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kettlerun · Commuter Kit 2027 · Lookbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--pw:210mm;--ph:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfd0cc;padding:36px 16px;font-family:system-ui,sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:32px}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;display:grid;grid-template-rows:10mm minmax(0,1fr) 6mm;gap:4mm;
+  padding:11mm 12mm 9mm;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:calc(var(--fs,1) * 7.6pt);line-height:1.38;
+  overflow-wrap:anywhere;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 40px rgba(0,0,0,.18)}
+.page.bleed{display:grid;padding:0;gap:0;grid-template-rows:minmax(0,1fr)}
+.pg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;min-width:0}
+.pg-head p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-section{flex:0 1 auto}
+.pg-brand{flex:0 1 auto;text-align:end}
+.pg-body{min-height:0;overflow:hidden;position:relative}
+.pg-foot{display:flex;justify-content:space-between;align-items:center;gap:8mm;white-space:nowrap}
+.pg-foot span{overflow:hidden;text-overflow:ellipsis}
+.pg-num{flex:none;font-variant-numeric:tabular-nums}
+
+/* pictures and placeholders */
+.pic,.cv-img,.op-img{display:block;width:100%;height:100%;object-fit:contain}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;background:var(--tile);color:var(--muted);text-align:center;padding:8%;overflow:hidden}
+.ph-mark{font-family:var(--display);font-size:3.6em;line-height:1;color:var(--ink);opacity:.82}
+.ph-name{font-family:var(--label);font-size:.78em;letter-spacing:.12em;text-transform:uppercase;max-width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.badges{position:absolute;top:2mm;inset-inline-start:2mm;display:flex;flex-wrap:wrap;gap:1mm}
+.badge{font-family:var(--label);font-size:.72em;line-height:1;letter-spacing:.1em;text-transform:uppercase;padding:.55em .7em .5em;background:var(--accent);color:var(--accent-ink)}
+.badge.b-best{background:var(--ink);color:var(--paper)}
+
+/* swatches, sizes, prices */
+.swatches{display:flex;align-items:center;gap:1.1mm;min-width:0}
+.sw{flex:none;display:inline-block;width:3mm;height:3mm;border-radius:50%;background:var(--sw);box-shadow:inset 0 0 0 .2mm rgba(0,0,0,.22)}
+.sw-none{background:repeating-linear-gradient(45deg,var(--line) 0 .5mm,transparent .5mm 1mm)}
+.sw-names{margin-inline-start:.8mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted);min-width:0}
+.sizes{display:flex;flex-wrap:nowrap;gap:.9mm;overflow:hidden}
+.sizes span{flex:none;font-family:var(--label);font-size:.84em;line-height:1;padding:.4em .45em .35em;border:.2mm solid var(--line);min-width:1.9em;text-align:center}
+.prices{display:flex;flex-wrap:wrap;gap:.6mm 3.2mm;align-items:baseline}
+.pr{display:flex;gap:1.2mm;align-items:baseline}
+.pr dt{font-family:var(--label);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pr dd{font-variant-numeric:tabular-nums;font-weight:600}
+
+/* line sheet grid */
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),minmax(0,1fr));gap:5mm;height:100%}
+.card{display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;overflow:hidden}
+.c-img{position:relative;min-height:0;overflow:hidden;background:var(--tile)}
+.c-img .ph{height:100%}
+.c-text{display:flex;flex-direction:column;gap:1mm;padding-top:2.2mm;min-width:0;height:13.2em;overflow:hidden}
+.c-text .prices{margin-top:auto}
+.g-note{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:0 10mm;align-items:end;padding:2mm 0 3mm;min-height:0;overflow:hidden}
+.g-head{min-width:0}
+.g-n{font-family:var(--label);font-size:1em;letter-spacing:.16em;color:var(--muted);margin-bottom:2mm}
+.g-title{font-family:var(--display);font-weight:400;font-size:7.4em;line-height:1.02;padding-bottom:.06em}
+.g-side{display:grid;gap:2.4mm;align-self:end;padding-bottom:1mm}
+.g-intro{font-size:1.25em;line-height:1.4}
+.g-count{font-family:var(--label);font-size:.8em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.c-sku{font-family:var(--label);font-size:.78em;letter-spacing:.08em;color:var(--muted)}
+.c-name{font-family:var(--display);font-size:1.32em;line-height:1.12;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-desc{color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* covers, openers, back page */
+.page.cover{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"art text" "art meta"}
+.or-portrait .page.cover{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"art" "text" "meta"}
+.or-portrait .cv-art.n3{grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr}
+.or-portrait .cv-art.n3 .cv-fig:first-child{grid-column:1;grid-row:1 / span 2}
+.or-portrait .cv-text{padding-top:10mm}
+.cv-art{grid-area:art;position:relative;min-height:0;display:grid;gap:4mm;padding:14mm;background:var(--tile)}
+.cv-art.n2{grid-template-rows:1fr 1fr}
+.cv-art.n3{grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr}
+.cv-art.n3 .cv-fig:first-child{grid-column:1 / -1}
+.cv-fig{min-height:0;min-width:0}
+.cv-art-empty{place-items:center}
+.cv-mono{font-family:var(--display);font-size:60mm;line-height:1;color:var(--ink);opacity:.12}
+.cv-text{grid-area:text;align-self:end;padding:16mm 14mm 8mm;min-width:0;overflow:hidden}
+.cv-kind{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:.9em;color:var(--muted);margin-bottom:5mm}
+.cv-brand{font-family:var(--display);font-size:4.6em;line-height:1;font-weight:400}
+.cv-collection{font-family:var(--display);font-size:1.7em;margin-top:3mm}
+.cv-tagline{margin-top:4mm;font-size:1.15em;color:var(--muted);max-width:110mm}
+.cv-meta{grid-area:meta;padding:6mm 14mm 14mm;display:grid;gap:6mm;align-content:end;min-width:0;overflow:hidden}
+.cv-intro{font-size:1.15em;max-width:105mm;color:var(--muted)}
+.terms dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 6mm}
+.terms dt{font-family:var(--label);font-size:.76em;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.6mm}
+.terms dd{font-size:1.02em}
+.terms-note{margin-top:3mm;color:var(--muted);font-size:.92em}
+.contact{font-style:normal;display:flex;flex-wrap:wrap;gap:1mm 5mm;color:var(--muted)}
+.page.opener{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig text"}
+.or-portrait .page.opener{grid-template-columns:1fr;grid-template-rows:minmax(0,1.45fr) minmax(0,1fr);grid-template-areas:"fig" "text"}
+.op-fig{grid-area:fig;min-height:0;background:var(--tile);padding:12mm}
+.op-fig .ph{height:100%}
+.op-text{grid-area:text;padding:14mm;display:flex;flex-direction:column;gap:3mm;min-height:0;overflow:hidden}
+.op-n{font-family:var(--label);letter-spacing:.14em;color:var(--muted)}
+.op-title{font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.op-intro{font-size:1.2em;max-width:120mm}
+.op-label{margin-top:auto;font-family:var(--label);font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.op-list{list-style:none;columns:2;column-gap:6mm}
+.op-list li{break-inside:avoid;padding:.6mm 0;border-bottom:.2mm solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.page.back{place-items:center}
+.bk-inner{width:min(150mm,80%);display:grid;gap:6mm;text-align:center;justify-items:center}
+.bk-kind{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.bk-brand{font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.bk-collection{font-size:1.3em}
+.bk-inner .terms dl{text-align:start}
+.bk-inner .contact{justify-content:center}
+
+/* contents */
+.ct{height:calc(100% - 1mm);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:6mm 14mm;grid-template-areas:"title title" "list side"}
+.fmt-lookbook .ct{grid-template-columns:1fr;grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"title" "list" "side"}
+.fmt-lookbook .ct-side{align-self:end;max-width:120mm}
+.fmt-lookbook .ct-intro{font-family:var(--display);font-size:1.9em;line-height:1.25}
+.or-portrait .page.opener{grid-template-rows:minmax(0,1.7fr) minmax(0,1fr)}
+.ct-title{grid-area:title;font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.ct-list{grid-area:list;list-style:none;align-self:start}
+.ct-list li{display:grid;grid-template-columns:12mm minmax(0,1fr) auto 14mm;align-items:baseline;gap:4mm;padding:3.2mm 0;border-bottom:.25mm solid var(--line)}
+.ct-n{font-family:var(--label);color:var(--muted)}
+.ct-name{font-family:var(--display);font-size:1.9em;line-height:1.1}
+.ct-count{color:var(--muted);font-size:.92em}
+.ct-page{text-align:end;font-variant-numeric:tabular-nums;font-size:1.3em}
+.ct-side{grid-area:side;display:grid;gap:5mm;align-content:start}
+.ct-intro{font-size:1.2em;line-height:1.45}
+.ct-prices{color:var(--muted)}
+
+/* lookbook item pages */
+.lb{height:100%;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:7mm}
+.or-landscape .lb{grid-template-rows:1fr;grid-template-columns:repeat(2,minmax(0,1fr))}
+.lb-item{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:7mm;min-height:0}
+.or-landscape .lb-item{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+.lb-fig{position:relative;background:var(--tile);min-height:0;padding:6mm}
+.lb-fig .ph{height:100%}
+.lb-text{display:flex;flex-direction:column;gap:2.2mm;justify-content:center;min-width:0;min-height:0;overflow:hidden}
+.lb-sku{font-family:var(--label);font-size:.82em;letter-spacing:.1em;color:var(--muted)}
+.lb-name{font-family:var(--display);font-size:2.3em;line-height:1.05;font-weight:400}
+.lb-desc{font-size:1.12em;line-height:1.45}
+.lb-text .prices{font-size:1.2em}
+.lb-tags{display:flex;flex-wrap:wrap;gap:1.2mm;color:var(--muted)}
+.lb-tags span::before{content:"#"}
+
+/* price list */
+.pl-intro{height:32mm;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8mm;align-items:start;overflow:hidden}
+.pl-intro .terms dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pl-kind{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.8em;color:var(--muted)}
+.pl-brand{font-family:var(--display);font-size:2.6em;line-height:1.05;font-weight:400}
+.pl-collection{color:var(--muted)}
+.pl-table,.of-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.pl-table th,.pl-table td{height:6.2mm;padding:0 1.6mm;text-align:start;vertical-align:middle;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:.2mm solid var(--line)}
+.pl-table thead th{height:7mm;font-family:var(--label);font-weight:400;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:.35mm solid var(--ink)}
+.pl-table .pl-sec th{height:8mm;vertical-align:bottom;padding-bottom:1mm;font-family:var(--display);font-weight:400;font-size:1.35em;border-bottom:.3mm solid var(--ink)}
+.pl-num{text-align:end !important;font-variant-numeric:tabular-nums}
+.pl-sku{font-family:var(--label);color:var(--muted);font-size:.9em}
+.pl-col .sw{width:2.4mm;height:2.4mm;margin-inline-end:.6mm;vertical-align:-.3mm}
+.pl-col span:not(.sw){color:var(--muted);margin-inline-start:.6mm}
+.flag{font-family:var(--label);font-size:.7em;letter-spacing:.08em;text-transform:uppercase;margin-inline-start:1.6mm;padding:.2em .45em;background:var(--accent);color:var(--accent-ink)}
+.flag.f-best{background:var(--ink);color:var(--paper)}
+.w-sku{width:10%}.w-name{width:30%}.w-col{width:22%}.w-size{width:12%}.w-moq{width:6%}.w-money{width:10%}
+.or-landscape .w-name{width:25%}
+
+/* order form */
+.of-top{height:36mm;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:8mm;align-items:start;overflow:hidden}
+.of-kind{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.8em;color:var(--muted)}
+.of-brand{font-family:var(--display);font-size:2.3em;line-height:1.05;font-weight:400}
+.of-collection{color:var(--muted)}
+.of-buyer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4mm 5mm}
+.field{display:flex;flex-direction:column;gap:.6mm;min-width:0}
+.field.wide{grid-column:span 2}
+.field span{font-family:var(--label);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.field i{display:block;height:5.4mm;border-bottom:.25mm solid var(--ink)}
+.of-table th,.of-table td{height:10.4mm;padding:0 1.4mm;text-align:start;vertical-align:middle;border-bottom:.2mm solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.of-table thead th{height:8mm;font-family:var(--label);font-weight:400;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:.35mm solid var(--ink)}
+.of-table .of-sec th{height:8mm;vertical-align:bottom;padding-bottom:1mm;font-family:var(--display);font-weight:400;font-size:1.25em;border-bottom:.3mm solid var(--ink)}
+.of-sku{font-family:var(--label);font-size:.88em;color:var(--muted)}
+.of-name span{display:block;overflow:hidden;text-overflow:ellipsis}
+.of-name small{display:block;color:var(--muted);font-size:.8em}
+.of-more .of-name span{opacity:.45}
+.of-col .sw{width:2.6mm;height:2.6mm;margin-inline-end:1mm;vertical-align:-.3mm}
+.of-num{text-align:end !important;font-variant-numeric:tabular-nums}
+.of-blank{border-inline-start:.2mm solid var(--line)}
+.boxes{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1mm;max-width:calc(var(--n) * 8.5mm)}
+.box{position:relative;display:block;height:7.4mm;border:.25mm solid var(--ink);background:var(--paper)}
+.box small{position:absolute;top:.4mm;inset-inline-start:.7mm;font-family:var(--label);font-size:.66em;line-height:1;color:var(--muted)}
+.of-table .w-sku{width:12%}.of-table .w-name{width:21%}.of-table .w-col{width:15%}.of-table .w-boxes{width:28%}.of-table .w-money{width:9.5%}.of-table .w-qty{width:5%}
+.of-totals{height:44mm;margin-top:2mm;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10mm;align-items:start;overflow:hidden}
+.of-sign{display:grid;gap:4mm}
+.of-sign .terms dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.of-sig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5mm}
+.of-sums{display:grid;gap:1.6mm}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) 34mm;align-items:end;gap:3mm}
+.sum span{font-family:var(--label);font-size:.8em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:end}
+.sum i{display:block;height:6.6mm;border-bottom:.25mm solid var(--ink)}
+.sum.grand span{color:var(--ink);font-weight:700}
+.sum.grand i{border-bottom-width:.6mm}
+.of-cur{text-align:end;color:var(--muted);font-size:.85em}
+.muted{color:var(--muted)}
+
+/* preview */
+.preview{display:flex;flex-direction:column;gap:36px;align-items:center}
+.pv{display:flex;flex-direction:column;gap:10px;align-items:center}
+.pv figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1e2024}
+.pv figcaption span{color:#555a60;font-weight:400}
+.pv-pages{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:24px}
+.pv-pages .page{zoom:.42}
+
+@media print{
+  body{background:none;padding:0}
+  .doc{display:block}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-circuit{--paper:#eceef0;--ink:#0d0f12;--muted:#59616a;--line:#cdd2d8;--accent:#c6f432;--accent-ink:#0d0f12;--tile:#ffffff;
+  --display:"Space Grotesk","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--text:"IBM Plex Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;--label:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.theme-circuit .page{font-size:calc(var(--fs,1) * 7.2pt)}
+.theme-circuit .pg-head{background:var(--ink);color:#fff;margin:0 -12mm;padding:0 12mm;align-items:center;font-family:var(--label);font-size:.9em;letter-spacing:.06em;text-transform:uppercase}
+.theme-circuit .pg-section::before{content:"";display:inline-block;width:2.2mm;height:2.2mm;background:var(--accent);margin-inline-end:2.4mm;vertical-align:.05mm}
+.theme-circuit .pg-brand{color:#aab2bb}
+.theme-circuit .pg-foot{font-family:var(--label);font-size:.84em;color:var(--muted)}
+.theme-circuit .pg-num{background:var(--ink);color:var(--accent);padding:.35em .8em}
+.theme-circuit .grid{gap:3mm}
+.theme-circuit .card{background:var(--tile);border:.25mm solid var(--line);grid-template-rows:auto minmax(0,1fr) auto}
+.theme-circuit .c-img{grid-row:2;background:
+  linear-gradient(var(--line) .15mm,transparent .15mm) 0 0/5mm 5mm,linear-gradient(90deg,var(--line) .15mm,transparent .15mm) 0 0/5mm 5mm;background-color:#f7f8f9;margin:0 2.4mm;border:.2mm solid var(--line)}
+.theme-circuit .c-text{display:contents}
+.theme-circuit .c-sku{grid-row:1;padding:2mm 2.4mm;font-weight:600;color:var(--ink);font-size:.86em;border-bottom:.25mm solid var(--line);margin-bottom:2mm}
+.theme-circuit .c-name,.theme-circuit .c-desc,.theme-circuit .swatches,.theme-circuit .sizes,.theme-circuit .prices{grid-row:auto;margin:0 2.4mm}
+.theme-circuit .card > .c-text > *:not(.c-sku){grid-column:1}
+.theme-circuit .c-name{font-weight:700;font-size:1.3em;margin-top:2mm;letter-spacing:-.01em}
+.theme-circuit .c-desc{margin-top:.8mm}
+.theme-circuit .swatches{margin-top:1.4mm}
+.theme-circuit .sizes{margin-top:1.2mm}
+.theme-circuit .sizes span{border-color:var(--ink);font-size:.8em}
+.theme-circuit .prices{margin:1.6mm 0 0;padding:1.6mm 2.4mm;border-top:.25mm solid var(--line);background:#f7f8f9;font-family:var(--label)}
+.theme-circuit .pr dd{font-weight:600}
+.theme-circuit .pr-ws dd{background:var(--accent);padding:0 .3em}
+.theme-circuit .badge{font-weight:600;letter-spacing:.04em}
+.theme-circuit .badge.b-best{background:var(--ink);color:var(--accent)}
+.theme-circuit .sw{border-radius:.4mm}
+.theme-circuit .ph{background:transparent}
+.theme-circuit .ph-mark{font-weight:700}
+.theme-circuit .page.cover{background:var(--ink);color:#fff}
+.theme-circuit.or-landscape .page.cover{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-areas:"text art" "meta art"}
+.theme-circuit .cv-art{background:linear-gradient(rgba(13,15,18,.08) .2mm,transparent .2mm) 0 0/8mm 8mm,linear-gradient(90deg,rgba(13,15,18,.08) .2mm,transparent .2mm) 0 0/8mm 8mm;background-color:#f2f4f6;padding:16mm}
+.theme-circuit .cv-fig{background:#fff;border:.25mm solid var(--line);padding:4mm}
+.theme-circuit .cv-text{padding:16mm 12mm 6mm}
+.theme-circuit .cv-kind{color:var(--accent);font-weight:600;letter-spacing:.1em}
+.theme-circuit .cv-brand{font-weight:700;font-size:5em;letter-spacing:-.04em;line-height:.92}
+.theme-circuit .cv-collection{font-family:var(--label);font-size:1.15em;color:var(--accent);margin-top:5mm}
+.theme-circuit .cv-tagline{color:#c5ccd3}
+.theme-circuit .cv-meta{padding:6mm 12mm 12mm}
+.theme-circuit .cv-meta .terms dl{border-top:.25mm solid #3a4048;padding-top:3mm}
+.theme-circuit .cv-meta .terms dt,.theme-circuit .cv-meta .contact,.theme-circuit .cv-intro{color:#9aa3ad}
+.theme-circuit .cv-meta .terms dd{font-family:var(--label);font-size:.95em}
+.theme-circuit .terms dt{font-size:.74em}
+.theme-circuit .ct-title{font-weight:700;letter-spacing:-.04em}
+.theme-circuit .ct-list li{background:var(--tile);border:.25mm solid var(--line);margin-bottom:1.6mm;padding:3mm 3.4mm}
+.theme-circuit .ct-n{font-weight:600;color:var(--ink);background:var(--accent);text-align:center;padding:.2em 0}
+.theme-circuit .ct-name{font-weight:500}
+.theme-circuit .ct-page{font-family:var(--label)}
+.theme-circuit .page.opener{background:var(--ink);color:#fff}
+.theme-circuit .op-fig{background:#f2f4f6;margin:0}
+.theme-circuit .op-n{color:var(--accent);font-size:1.3em}
+.theme-circuit .op-title{font-weight:700;letter-spacing:-.04em}
+.theme-circuit .op-intro{color:#c5ccd3}
+.theme-circuit .op-label{color:#9aa3ad}
+.theme-circuit .op-list li{border-bottom-color:#3a4048;font-family:var(--label);font-size:.92em}
+.theme-circuit .lb-item{background:var(--tile);border:.25mm solid var(--line);padding:5mm}
+.theme-circuit .lb-fig{background:#f7f8f9;border:.2mm solid var(--line)}
+.theme-circuit .lb-name{font-weight:700;letter-spacing:-.03em}
+.theme-circuit .lb-sku{font-weight:600;color:var(--ink)}
+.theme-circuit .lb-text .prices{padding:2mm 0 0;margin:0;background:none;border-top:.25mm solid var(--line)}
+.theme-circuit .page.back{background:var(--ink);color:#fff}
+.theme-circuit .bk-kind{color:var(--accent)}
+.theme-circuit .bk-brand{font-weight:700;letter-spacing:-.04em}
+.theme-circuit .back .terms dt,.theme-circuit .back .contact{color:#9aa3ad}
+.theme-circuit .pl-table,.theme-circuit .of-table{background:var(--tile)}
+.theme-circuit .pl-table thead th,.theme-circuit .of-table thead th{background:var(--ink);color:#fff;border:0;padding-inline:1.6mm}
+.theme-circuit .pl-sec th,.theme-circuit .of-sec th{font-weight:700 !important;background:var(--paper)}
+.theme-circuit .pl-money,.theme-circuit .of-num{font-family:var(--label)}
+.theme-circuit .pl-brand,.theme-circuit .of-brand{font-weight:700;letter-spacing:-.03em}
+.theme-circuit .flag{color:var(--ink)}
+.theme-circuit .flag.f-best{color:var(--accent)}
+.theme-circuit .box{border-radius:0}
+.theme-circuit .sum.grand i{border-bottom-color:var(--ink)}
+
+</style>
+</head>
+<body>
+<main class="doc theme-circuit fmt-lookbook or-portrait" data-pages="13">
+<section class="page bleed cover cover-lookbook">
+<div class="cv-art n3"><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDI0MCBxMCAtMjYgMjYgLTI2IGg3MCB2NTIgaC03MCBxLTI2IDAgLTI2IC0yNnoiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzAiIHk9IjE1MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMjAiIHJ4PSI0MCIgZmlsbD0iIzJmMzMzOCIvPgo8Y2lyY2xlIGN4PSIyOTAiIGN5PSIyMTAiIHI9IjQ2IiBmaWxsPSIjMjEyNDI3Ii8+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMjEwIiByPSIzNiIgZmlsbD0iI2Y0ZjZkOCIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjIxMCIgcj0iMTgiIGZpbGw9IiNmZmZkZTgiLz4KPHJlY3QgeD0iMjAwIiB5PSIxNjYiIHdpZHRoPSI1NCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNjNmY0MzIiLz48cmVjdCB4PSIxOTYiIHk9IjI1MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTIiLz4KPC9zdmc+Cg==" alt="Beacon 800 Front Light"></figure><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTY4IiB5PSI3MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQwIiByeD0iMTAiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzYiIHk9IjEwNCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjE2IiBmaWxsPSIjMmYzMzM4Ii8+CjxwYXRoIGQ9Ik0xNzYgMTIwIHEtMzAgMjAgLTMwIDYwIHYxMzAgcTAgMTggMTggMTggaDcyIHExOCAwIDE4IC0xOCB2LTEzMCBxMCAtNDAgLTMwIC02MCB6IiBmaWxsPSIjOWZjM2Q2Ii8+PHJlY3QgeD0iMTQ2IiB5PSIyMDAiIHdpZHRoPSIxMDgiIGhlaWdodD0iNTYiIGZpbGw9IiM4N2E2YjYiLz4KPHJlY3QgeD0iMTYwIiB5PSIxNTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNjAiIHJ4PSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMiIvPgo8L3N2Zz4K" alt="Steel Bottle"></figure><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDEzMCBMMzEwIDEzMCBMMjAwIDMyMCBaIiBmaWxsPSIjMTYxODFiIi8+PHBhdGggZD0iTTExMCAxNDIgTDI5MCAxNDIiIHN0cm9rZT0iI2M2ZjQzMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTExOCAxNTAgTDIwMCAyOTYiIHN0cm9rZT0iIzUwNTI1NCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI4IDYiLz4KPHJlY3QgeD0iMTMwIiB5PSIxMTgiIHdpZHRoPSIxOCIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiMyZjMzMzgiLz48cmVjdCB4PSIxOTAiIHk9IjExOCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iIzJmMzMzOCIvPjxyZWN0IHg9IjI1MCIgeT0iMTE4IiB3aWR0aD0iMTgiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjMmYzMzM4Ii8+Cjwvc3ZnPgo=" alt="Frame Bag"></figure></div>
+<div class="cv-text"><p class="cv-kind">Lookbook</p><h1 class="cv-brand" dir="ltr">Kettlerun</h1><p class="cv-collection" dir="ltr">Commuter Kit 2027</p><p class="cv-tagline" dir="ltr">Small, tough parts for people who ride every day.</p></div>
+<div class="cv-meta"><address class="contact"><span dir="ltr">dealers@kettlerun.example</span><span dir="ltr">kettlerun.example</span></address></div>
+</section>
+<section class="page contents">
+<header class="pg-head"><p class="pg-section" dir="ltr">Contents</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="ct"><h2 class="ct-title">Contents</h2><ol class="ct-list"><li><span class="ct-n">01</span><span class="ct-name" dir="ltr">Lights</span><span class="ct-count">3 products</span><span class="ct-page">3</span></li><li><span class="ct-n">02</span><span class="ct-name" dir="ltr">Bells &amp; locks</span><span class="ct-count">2 products</span><span class="ct-page">6</span></li><li><span class="ct-n">03</span><span class="ct-name" dir="ltr">Bottles &amp; cages</span><span class="ct-count">2 products</span><span class="ct-page">8</span></li><li><span class="ct-n">04</span><span class="ct-name" dir="ltr">Bags &amp; tools</span><span class="ct-count">4 products</span><span class="ct-page">10</span></li></ol><div class="ct-side"><p class="ct-intro" dir="ltr">Lights, locks, bottles and bags for the daily ride. Every part is tested on our own commute through a wet winter before it goes in the catalog.</p></div></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 2 / 13</span></footer>
+</section>
+<section class="page bleed opener">
+<figure class="op-fig"><img class="op-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDI0MCBxMCAtMjYgMjYgLTI2IGg3MCB2NTIgaC03MCBxLTI2IDAgLTI2IC0yNnoiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzAiIHk9IjE1MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMjAiIHJ4PSI0MCIgZmlsbD0iIzJmMzMzOCIvPgo8Y2lyY2xlIGN4PSIyOTAiIGN5PSIyMTAiIHI9IjQ2IiBmaWxsPSIjMjEyNDI3Ii8+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMjEwIiByPSIzNiIgZmlsbD0iI2Y0ZjZkOCIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjIxMCIgcj0iMTgiIGZpbGw9IiNmZmZkZTgiLz4KPHJlY3QgeD0iMjAwIiB5PSIxNjYiIHdpZHRoPSI1NCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNjNmY0MzIiLz48cmVjdCB4PSIxOTYiIHk9IjI1MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTIiLz4KPC9zdmc+Cg==" alt="Beacon 800 Front Light"></figure>
+<div class="op-text"><p class="op-n">01</p><h2 class="op-title" dir="ltr">Lights</h2><p class="op-intro" dir="ltr">USB-C lights that clip on without tools.</p><p class="op-label">In this section</p><ul class="op-list"><li dir="ltr">Beacon 800 Front Light</li><li dir="ltr">Ember Rear Light</li><li dir="ltr">Spoke Reflectors</li></ul></div>
+</section>
+<section class="page items n2">
+<header class="pg-head"><p class="pg-section" dir="ltr">01 Lights</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDI0MCBxMCAtMjYgMjYgLTI2IGg3MCB2NTIgaC03MCBxLTI2IDAgLTI2IC0yNnoiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzAiIHk9IjE1MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMjAiIHJ4PSI0MCIgZmlsbD0iIzJmMzMzOCIvPgo8Y2lyY2xlIGN4PSIyOTAiIGN5PSIyMTAiIHI9IjQ2IiBmaWxsPSIjMjEyNDI3Ii8+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMjEwIiByPSIzNiIgZmlsbD0iI2Y0ZjZkOCIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjIxMCIgcj0iMTgiIGZpbGw9IiNmZmZkZTgiLz4KPHJlY3QgeD0iMjAwIiB5PSIxNjYiIHdpZHRoPSI1NCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNjNmY0MzIiLz48cmVjdCB4PSIxOTYiIHk9IjI1MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTIiLz4KPC9zdmc+Cg==" alt="Beacon 800 Front Light"><span class="badges"><span class="badge b-new">New</span><span class="badge b-best">Bestseller</span></span></figure>
+<div class="lb-text"><p class="lb-sku">KR-L01</p><h3 class="lb-name" dir="ltr">Beacon 800 Front Light</h3><p class="lb-desc" dir="ltr">800 lumens, USB-C charging, 3 hours on high. IP66.</p><p class="swatches"><span class="sw" style="--sw:#2f3338" title="Graphite"></span><span class="sw" style="--sw:#c6f432" title="Signal"></span><span class="sw-names" dir="ltr">Graphite, Signal</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€69.00</dd></div></dl><p class="lb-tags"><span dir="ltr">USB-C</span><span dir="ltr">IP66</span></p></div></article><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTUwIiB5PSIxMDgiIHdpZHRoPSIxMDAiIGhlaWdodD0iMjEwIiByeD0iMzQiIGZpbGw9IiMyZjMzMzgiLz48cmVjdCB4PSIxNjQiIHk9IjEyNCIgd2lkdGg9IjcyIiBoZWlnaHQ9IjE1MCIgcng9IjI2IiBmaWxsPSIjYzkzMDJhIi8+CjxyZWN0IHg9IjE3NiIgeT0iMTQwIiB3aWR0aD0iNDgiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiNlZjVhNGMiLz48cmVjdCB4PSIxOTAiIHk9IjI4OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjEyIiByeD0iNCIgZmlsbD0iI2M2ZjQzMiIvPjxyZWN0IHg9IjEyMCIgeT0iMTkwIiB3aWR0aD0iMzAiIGhlaWdodD0iNDAiIHJ4PSI2IiBmaWxsPSIjMWUyMTI1Ii8+Cjwvc3ZnPgo=" alt="Ember Rear Light"></figure>
+<div class="lb-text"><p class="lb-sku">KR-L02</p><h3 class="lb-name" dir="ltr">Ember Rear Light</h3><p class="lb-desc" dir="ltr">A 60 lumen rear light with a brake sensor.</p><p class="swatches"><span class="sw" style="--sw:#2f3338" title="Graphite"></span><span class="sw-names" dir="ltr">Graphite</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€29.00</dd></div></dl><p class="lb-tags"><span dir="ltr">USB-C</span><span dir="ltr">brake sensor</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 4 / 13</span></footer>
+</section>
+<section class="page items n1">
+<header class="pg-head"><p class="pg-section" dir="ltr">01 Lights</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><div class="ph pic" role="img" aria-label="Spoke Reflectors"><span class="ph-mark" dir="ltr">SR</span><span class="ph-name" dir="ltr">Spoke Reflectors</span></div></figure>
+<div class="lb-text"><p class="lb-sku">KR-L03</p><h3 class="lb-name" dir="ltr">Spoke Reflectors</h3><p class="lb-desc" dir="ltr">Four clip-on reflectors for steel spokes.</p><p class="swatches"><span class="sw" style="--sw:#c3c7cc" title="Silver"></span><span class="sw-names" dir="ltr">Silver</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€9.00</dd></div></dl><p class="lb-tags"><span dir="ltr">pack of 4</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 5 / 13</span></footer>
+</section>
+<section class="page bleed opener">
+<figure class="op-fig"><img class="op-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTIwIiB5PSIyODAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzFlMjEyNSIvPjxwYXRoIGQ9Ik0xMjggMjg0IHEwIC0xMjAgNzIgLTEyMCBxNzIgMCA3MiAxMjAgeiIgZmlsbD0iI2MzYzdjYyIvPgo8cGF0aCBkPSJNMTUwIDI3MCBxNCAtNzYgNTAgLTg0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMTAiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTYwIiByPSIxMCIgZmlsbD0iIzg5OGI4ZiIvPgo8cGF0aCBkPSJNMjcwIDMwMCBsNTAgLTMwIiBzdHJva2U9IiM5YzlmYTMiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" alt="Ping Bell"></figure>
+<div class="op-text"><p class="op-n">02</p><h2 class="op-title" dir="ltr">Bells &amp; locks</h2><p class="op-label">In this section</p><ul class="op-list"><li dir="ltr">Ping Bell</li><li dir="ltr">Shackle U-Lock</li></ul></div>
+</section>
+<section class="page items n2">
+<header class="pg-head"><p class="pg-section" dir="ltr">02 Bells &amp; locks</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTIwIiB5PSIyODAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzFlMjEyNSIvPjxwYXRoIGQ9Ik0xMjggMjg0IHEwIC0xMjAgNzIgLTEyMCBxNzIgMCA3MiAxMjAgeiIgZmlsbD0iI2MzYzdjYyIvPgo8cGF0aCBkPSJNMTUwIDI3MCBxNCAtNzYgNTAgLTg0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMTAiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii4yNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTYwIiByPSIxMCIgZmlsbD0iIzg5OGI4ZiIvPgo8cGF0aCBkPSJNMjcwIDMwMCBsNTAgLTMwIiBzdHJva2U9IiM5YzlmYTMiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" alt="Ping Bell"></figure>
+<div class="lb-text"><p class="lb-sku">KR-B01</p><h3 class="lb-name" dir="ltr">Ping Bell</h3><p class="lb-desc" dir="ltr">A small brass-core bell with a loud single ping.</p><p class="swatches"><span class="sw" style="--sw:#c3c7cc" title="Silver"></span><span class="sw" style="--sw:#16181b" title="Black"></span><span class="sw" style="--sw:#c6f432" title="Signal"></span><span class="sw-names" dir="ltr">Silver, Black, Signal</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€13.00</dd></div></dl><p class="lb-tags"><span dir="ltr">fits 22-31.8 mm</span></p></div></article><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTE0MCAyNTAgVjE2MCBhNjAgNjAgMCAwIDEgMTIwIDAgVjI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxODFiIiBzdHJva2Utd2lkdGg9IjMwIi8+PHBhdGggZD0iTTE0MCAyNTAgVjE3MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiIG9wYWNpdHk9Ii4xNSIvPgo8cmVjdCB4PSIxMDQiIHk9IjIzOCIgd2lkdGg9IjE5MiIgaGVpZ2h0PSI0NiIgcng9IjIwIiBmaWxsPSIjMWUyMTI1Ii8+PHJlY3QgeD0iMTkwIiB5PSIyNTIiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxOCIgcng9IjQiIGZpbGw9IiNjNmY0MzIiLz4KPC9zdmc+Cg==" alt="Shackle U-Lock"></figure>
+<div class="lb-text"><p class="lb-sku">KR-B02</p><h3 class="lb-name" dir="ltr">Shackle U-Lock</h3><p class="lb-desc" dir="ltr">A 16 mm hardened steel shackle with a frame mount.</p><p class="swatches"><span class="sw" style="--sw:#16181b" title="Black"></span><span class="sw-names" dir="ltr">Black</span></p><p class="sizes"><span>Mini</span><span>Standard</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€64.00</dd></div></dl><p class="lb-tags"><span dir="ltr">16 mm shackle</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 7 / 13</span></footer>
+</section>
+<section class="page bleed opener">
+<figure class="op-fig"><img class="op-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTY4IiB5PSI3MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQwIiByeD0iMTAiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzYiIHk9IjEwNCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjE2IiBmaWxsPSIjMmYzMzM4Ii8+CjxwYXRoIGQ9Ik0xNzYgMTIwIHEtMzAgMjAgLTMwIDYwIHYxMzAgcTAgMTggMTggMTggaDcyIHExOCAwIDE4IC0xOCB2LTEzMCBxMCAtNDAgLTMwIC02MCB6IiBmaWxsPSIjOWZjM2Q2Ii8+PHJlY3QgeD0iMTQ2IiB5PSIyMDAiIHdpZHRoPSIxMDgiIGhlaWdodD0iNTYiIGZpbGw9IiM4N2E2YjYiLz4KPHJlY3QgeD0iMTYwIiB5PSIxNTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNjAiIHJ4PSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMiIvPgo8L3N2Zz4K" alt="Steel Bottle"></figure>
+<div class="op-text"><p class="op-n">03</p><h2 class="op-title" dir="ltr">Bottles &amp; cages</h2><p class="op-label">In this section</p><ul class="op-list"><li dir="ltr">Steel Bottle</li><li dir="ltr">Alloy Cage</li></ul></div>
+</section>
+<section class="page items n2">
+<header class="pg-head"><p class="pg-section" dir="ltr">03 Bottles &amp; cages</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTY4IiB5PSI3MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjQwIiByeD0iMTAiIGZpbGw9IiMxZTIxMjUiLz48cmVjdCB4PSIxNzYiIHk9IjEwNCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjE2IiBmaWxsPSIjMmYzMzM4Ii8+CjxwYXRoIGQ9Ik0xNzYgMTIwIHEtMzAgMjAgLTMwIDYwIHYxMzAgcTAgMTggMTggMTggaDcyIHExOCAwIDE4IC0xOCB2LTEzMCBxMCAtNDAgLTMwIC02MCB6IiBmaWxsPSIjOWZjM2Q2Ii8+PHJlY3QgeD0iMTQ2IiB5PSIyMDAiIHdpZHRoPSIxMDgiIGhlaWdodD0iNTYiIGZpbGw9IiM4N2E2YjYiLz4KPHJlY3QgeD0iMTYwIiB5PSIxNTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxNjAiIHJ4PSI1IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMiIvPgo8L3N2Zz4K" alt="Steel Bottle"><span class="badges"><span class="badge b-best">Bestseller</span></span></figure>
+<div class="lb-text"><p class="lb-sku">KR-C01</p><h3 class="lb-name" dir="ltr">Steel Bottle</h3><p class="lb-desc" dir="ltr">600 ml double-wall bottle. Keeps water cold for 12 hours.</p><p class="swatches"><span class="sw" style="--sw:#9fc3d6" title="Glacier"></span><span class="sw" style="--sw:#2f3338" title="Graphite"></span><span class="sw" style="--sw:#c6f432" title="Signal"></span><span class="sw-names" dir="ltr">Glacier, Graphite, Signal</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€24.00</dd></div></dl><p class="lb-tags"><span dir="ltr">600 ml</span><span dir="ltr">insulated</span></p></div></article><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTE3NiAxMjAgcS0zMCAyMCAtMzAgNjAgdjEzMCBxMCAxOCAxOCAxOCBoNzIgcTE4IDAgMTggLTE4IHYtMTMwIHEwIC00MCAtMzAgLTYwIHoiIGZpbGw9IiNlM2U2ZWEiLz4KPHBhdGggZD0iTTE1MCAxNTAgdjE3MCBoMTAwIHYtMTcwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjE4MWIiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTUwIDIzMCBxNTAgMzAgMTAwIDAgTTE1MCAxODAgbDEwMCA4MCBNMjUwIDE4MCBsLTEwMCA4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYxODFiIiBzdHJva2Utd2lkdGg9IjEwIi8+Cjwvc3ZnPgo=" alt="Alloy Cage"></figure>
+<div class="lb-text"><p class="lb-sku">KR-C02</p><h3 class="lb-name" dir="ltr">Alloy Cage</h3><p class="lb-desc" dir="ltr">A 38 g side-entry cage for small frames.</p><p class="swatches"><span class="sw" style="--sw:#16181b" title="Black"></span><span class="sw" style="--sw:#c3c7cc" title="Silver"></span><span class="sw-names" dir="ltr">Black, Silver</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€15.00</dd></div></dl><p class="lb-tags"><span dir="ltr">side entry</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 9 / 13</span></footer>
+</section>
+<section class="page bleed opener">
+<figure class="op-fig"><img class="op-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDEzMCBMMzEwIDEzMCBMMjAwIDMyMCBaIiBmaWxsPSIjMTYxODFiIi8+PHBhdGggZD0iTTExMCAxNDIgTDI5MCAxNDIiIHN0cm9rZT0iI2M2ZjQzMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTExOCAxNTAgTDIwMCAyOTYiIHN0cm9rZT0iIzUwNTI1NCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI4IDYiLz4KPHJlY3QgeD0iMTMwIiB5PSIxMTgiIHdpZHRoPSIxOCIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiMyZjMzMzgiLz48cmVjdCB4PSIxOTAiIHk9IjExOCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iIzJmMzMzOCIvPjxyZWN0IHg9IjI1MCIgeT0iMTE4IiB3aWR0aD0iMTgiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjMmYzMzM4Ii8+Cjwvc3ZnPgo=" alt="Frame Bag"></figure>
+<div class="op-text"><p class="op-n">04</p><h2 class="op-title" dir="ltr">Bags &amp; tools</h2><p class="op-label">In this section</p><ul class="op-list"><li dir="ltr">Frame Bag</li><li dir="ltr">Saddle Pack</li><li dir="ltr">Multitool 12</li><li dir="ltr">Tyre Levers</li></ul></div>
+</section>
+<section class="page items n2">
+<header class="pg-head"><p class="pg-section" dir="ltr">04 Bags &amp; tools</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTkwIDEzMCBMMzEwIDEzMCBMMjAwIDMyMCBaIiBmaWxsPSIjMTYxODFiIi8+PHBhdGggZD0iTTExMCAxNDIgTDI5MCAxNDIiIHN0cm9rZT0iI2M2ZjQzMiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTExOCAxNTAgTDIwMCAyOTYiIHN0cm9rZT0iIzUwNTI1NCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI4IDYiLz4KPHJlY3QgeD0iMTMwIiB5PSIxMTgiIHdpZHRoPSIxOCIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiMyZjMzMzgiLz48cmVjdCB4PSIxOTAiIHk9IjExOCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjI4IiByeD0iMyIgZmlsbD0iIzJmMzMzOCIvPjxyZWN0IHg9IjI1MCIgeT0iMTE4IiB3aWR0aD0iMTgiIGhlaWdodD0iMjgiIHJ4PSIzIiBmaWxsPSIjMmYzMzM4Ii8+Cjwvc3ZnPgo=" alt="Frame Bag"><span class="badges"><span class="badge b-new">New</span></span></figure>
+<div class="lb-text"><p class="lb-sku">KR-T01</p><h3 class="lb-name" dir="ltr">Frame Bag</h3><p class="lb-desc" dir="ltr">A waterproof frame bag with a roll-top zip.</p><p class="swatches"><span class="sw" style="--sw:#16181b" title="Black"></span><span class="sw-names" dir="ltr">Black</span></p><p class="sizes"><span>S</span><span>M</span><span>L</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€49.00</dd></div></dl><p class="lb-tags"><span dir="ltr">waterproof</span></p></div></article><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHBhdGggZD0iTTgwIDE3MCBoMTYwIHE3MCAwIDkwIDUwIHEtNjAgNzAgLTE3MCA3MCBoLTgwIHoiIGZpbGw9IiM1OTYxM2YiLz48cmVjdCB4PSIxNTAiIHk9IjE2MCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE0MCIgZmlsbD0iIzJmMzMzOCIvPgo8cmVjdCB4PSIyMjAiIHk9IjE2MCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjEzNCIgZmlsbD0iIzJmMzMzOCIvPjxwYXRoIGQ9Ik05NiAyMDAgaDEyMCIgc3Ryb2tlPSIjYzZmNDMyIiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNNjAgMTUwIGgxMjAgcTIwIDAgMjAgLTE0IGgtMTQwIHoiIGZpbGw9IiMxZTIxMjUiLz4KPC9zdmc+Cg==" alt="Saddle Pack"></figure>
+<div class="lb-text"><p class="lb-sku">KR-T02</p><h3 class="lb-name" dir="ltr">Saddle Pack</h3><p class="lb-desc" dir="ltr">A 1.2 litre wedge pack for a tube and tools.</p><p class="swatches"><span class="sw" style="--sw:#16181b" title="Black"></span><span class="sw" style="--sw:#59613f" title="Olive"></span><span class="sw-names" dir="ltr">Black, Olive</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€35.00</dd></div></dl><p class="lb-tags"><span dir="ltr">1.2 litre</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 11 / 13</span></footer>
+</section>
+<section class="page items n2">
+<header class="pg-head"><p class="pg-section" dir="ltr">04 Bags &amp; tools</p><p class="pg-brand" dir="ltr">Kettlerun · Commuter Kit 2027</p></header>
+<div class="pg-body"><div class="lb"><article class="lb-item"><figure class="lb-fig"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTE4IDIwMCAyMTApIj48cmVjdCB4PSIxMDAiIHk9IjE4MiIgd2lkdGg9IjIwMCIgaGVpZ2h0PSI1NiIgcng9IjIwIiBmaWxsPSIjYzNjN2NjIi8+CjxyZWN0IHg9IjI3MCIgeT0iMTk2IiB3aWR0aD0iODAiIGhlaWdodD0iMTQiIHJ4PSI0IiBmaWxsPSIjOTI5NTk5IiB0cmFuc2Zvcm09InJvdGF0ZSgtMzYgMjcwIDIwMykiLz48cmVjdCB4PSIyNzAiIHk9IjE5NiIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iIzkyOTU5OSIgdHJhbnNmb3JtPSJyb3RhdGUoLTIwIDI3MCAyMDMpIi8+PHJlY3QgeD0iMjcwIiB5PSIxOTYiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9IiM5Mjk1OTkiIHRyYW5zZm9ybT0icm90YXRlKC02IDI3MCAyMDMpIi8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMjEwIiByPSI5IiBmaWxsPSIjMmYzMzM4Ii8+PGNpcmNsZSBjeD0iMjcyIiBjeT0iMjEwIiByPSI5IiBmaWxsPSIjMmYzMzM4Ii8+CjxyZWN0IHg9IjE1MCIgeT0iMTk2IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjI1Ii8+PC9nPgo8L3N2Zz4K" alt="Multitool 12"><span class="badges"><span class="badge b-new">New</span></span></figure>
+<div class="lb-text"><p class="lb-sku">KR-T03</p><h3 class="lb-name" dir="ltr">Multitool 12</h3><p class="lb-desc" dir="ltr">Twelve tools including a chain breaker and Torx T25.</p><p class="swatches"><span class="sw" style="--sw:#c3c7cc" title="Silver"></span><span class="sw-names" dir="ltr">Silver</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€32.00</dd></div></dl><p class="lb-tags"><span dir="ltr">12 functions</span></p></div></article><article class="lb-item"><figure class="lb-fig"><div class="ph pic" role="img" aria-label="Tyre Levers"><span class="ph-mark" dir="ltr">TL</span><span class="ph-name" dir="ltr">Tyre Levers</span></div></figure>
+<div class="lb-text"><p class="lb-sku">KR-T04</p><h3 class="lb-name" dir="ltr">Tyre Levers</h3><p class="lb-desc" dir="ltr">A pair of nylon levers that hook onto a spoke.</p><p class="swatches"><span class="sw" style="--sw:#c6f432" title="Signal"></span><span class="sw-names" dir="ltr">Signal</span></p><dl class="prices"><div class="pr pr-rt"><dt>Retail</dt><dd>€5.00</dd></div></dl><p class="lb-tags"><span dir="ltr">pair</span></p></div></article></div></div>
+<footer class="pg-foot"><span dir="ltr">kettlerun.example</span><span class="pg-num">Page 12 / 13</span></footer>
+</section>
+<section class="page bleed back"><div class="bk-inner"><p class="bk-kind">To order</p><h2 class="bk-brand" dir="ltr">Kettlerun</h2><p class="bk-collection" dir="ltr">Commuter Kit 2027</p><div class="terms"><dl><div><dt>Minimum order</dt><dd dir="auto">€600.00</dd></div><div><dt>Lead time</dt><dd dir="ltr">Ships in 5 working days</dd></div><div><dt>Payment</dt><dd dir="ltr">Card, or 30 days net for approved dealers</dd></div><div><dt>Shipping</dt><dd dir="ltr">Free EU shipping over €1,000</dd></div><div><dt>Currency</dt><dd dir="ltr">EUR</dd></div></dl></div><address class="contact"><span dir="ltr">Kettlerun dealer desk</span><span dir="ltr">Unit 14, Canal Works, Dublin</span><span dir="ltr">dealers@kettlerun.example</span><span dir="ltr">kettlerun.example</span></address></div></section>
+</main>
+<script>(function(){var BOX='.pg-body,.card,.c-text,.g-note,.lb-text,.cv-text,.cv-meta,.op-text,.bk-inner,.of-top,.pl-intro,.of-totals';
+function over(p){var bad=false;p.querySelectorAll(BOX).forEach(function(b){if(b.scrollHeight>b.clientHeight+1)bad=true;});return bad;}
+function fit(){var bad=0,min=1;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--fs','1');while(over(p)&&s>0.81){s=Math.round((s-0.04)*100)/100;p.style.setProperty('--fs',String(s));}
+p.setAttribute('data-scale',String(s));if(s<min)min=s;if(over(p))bad++;});var h=document.documentElement;h.setAttribute('data-min-scale',String(min));h.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper &amp; Wick · Nocturne Collection · Wholesale line sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Tenor+Sans&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--pw:210mm;--ph:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfd0cc;padding:36px 16px;font-family:system-ui,sans-serif}
+.doc{display:flex;flex-direction:column;align-items:center;gap:32px}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;display:grid;grid-template-rows:10mm minmax(0,1fr) 6mm;gap:4mm;
+  padding:11mm 12mm 9mm;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:calc(var(--fs,1) * 7.6pt);line-height:1.38;
+  overflow-wrap:anywhere;box-shadow:0 1px 2px rgba(0,0,0,.1),0 18px 40px rgba(0,0,0,.18)}
+.page.bleed{display:grid;padding:0;gap:0;grid-template-rows:minmax(0,1fr)}
+.pg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;min-width:0}
+.pg-head p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-section{flex:0 1 auto}
+.pg-brand{flex:0 1 auto;text-align:end}
+.pg-body{min-height:0;overflow:hidden;position:relative}
+.pg-foot{display:flex;justify-content:space-between;align-items:center;gap:8mm;white-space:nowrap}
+.pg-foot span{overflow:hidden;text-overflow:ellipsis}
+.pg-num{flex:none;font-variant-numeric:tabular-nums}
+
+/* pictures and placeholders */
+.pic,.cv-img,.op-img{display:block;width:100%;height:100%;object-fit:contain}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;background:var(--tile);color:var(--muted);text-align:center;padding:8%;overflow:hidden}
+.ph-mark{font-family:var(--display);font-size:3.6em;line-height:1;color:var(--ink);opacity:.82}
+.ph-name{font-family:var(--label);font-size:.78em;letter-spacing:.12em;text-transform:uppercase;max-width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.badges{position:absolute;top:2mm;inset-inline-start:2mm;display:flex;flex-wrap:wrap;gap:1mm}
+.badge{font-family:var(--label);font-size:.72em;line-height:1;letter-spacing:.1em;text-transform:uppercase;padding:.55em .7em .5em;background:var(--accent);color:var(--accent-ink)}
+.badge.b-best{background:var(--ink);color:var(--paper)}
+
+/* swatches, sizes, prices */
+.swatches{display:flex;align-items:center;gap:1.1mm;min-width:0}
+.sw{flex:none;display:inline-block;width:3mm;height:3mm;border-radius:50%;background:var(--sw);box-shadow:inset 0 0 0 .2mm rgba(0,0,0,.22)}
+.sw-none{background:repeating-linear-gradient(45deg,var(--line) 0 .5mm,transparent .5mm 1mm)}
+.sw-names{margin-inline-start:.8mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted);min-width:0}
+.sizes{display:flex;flex-wrap:nowrap;gap:.9mm;overflow:hidden}
+.sizes span{flex:none;font-family:var(--label);font-size:.84em;line-height:1;padding:.4em .45em .35em;border:.2mm solid var(--line);min-width:1.9em;text-align:center}
+.prices{display:flex;flex-wrap:wrap;gap:.6mm 3.2mm;align-items:baseline}
+.pr{display:flex;gap:1.2mm;align-items:baseline}
+.pr dt{font-family:var(--label);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pr dd{font-variant-numeric:tabular-nums;font-weight:600}
+
+/* line sheet grid */
+.grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),minmax(0,1fr));gap:5mm;height:100%}
+.card{display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;overflow:hidden}
+.c-img{position:relative;min-height:0;overflow:hidden;background:var(--tile)}
+.c-img .ph{height:100%}
+.c-text{display:flex;flex-direction:column;gap:1mm;padding-top:2.2mm;min-width:0;height:13.2em;overflow:hidden}
+.c-text .prices{margin-top:auto}
+.g-note{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:0 10mm;align-items:end;padding:2mm 0 3mm;min-height:0;overflow:hidden}
+.g-head{min-width:0}
+.g-n{font-family:var(--label);font-size:1em;letter-spacing:.16em;color:var(--muted);margin-bottom:2mm}
+.g-title{font-family:var(--display);font-weight:400;font-size:7.4em;line-height:1.02;padding-bottom:.06em}
+.g-side{display:grid;gap:2.4mm;align-self:end;padding-bottom:1mm}
+.g-intro{font-size:1.25em;line-height:1.4}
+.g-count{font-family:var(--label);font-size:.8em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.c-sku{font-family:var(--label);font-size:.78em;letter-spacing:.08em;color:var(--muted)}
+.c-name{font-family:var(--display);font-size:1.32em;line-height:1.12;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-desc{color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* covers, openers, back page */
+.page.cover{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"art text" "art meta"}
+.or-portrait .page.cover{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"art" "text" "meta"}
+.or-portrait .cv-art.n3{grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr}
+.or-portrait .cv-art.n3 .cv-fig:first-child{grid-column:1;grid-row:1 / span 2}
+.or-portrait .cv-text{padding-top:10mm}
+.cv-art{grid-area:art;position:relative;min-height:0;display:grid;gap:4mm;padding:14mm;background:var(--tile)}
+.cv-art.n2{grid-template-rows:1fr 1fr}
+.cv-art.n3{grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr}
+.cv-art.n3 .cv-fig:first-child{grid-column:1 / -1}
+.cv-fig{min-height:0;min-width:0}
+.cv-art-empty{place-items:center}
+.cv-mono{font-family:var(--display);font-size:60mm;line-height:1;color:var(--ink);opacity:.12}
+.cv-text{grid-area:text;align-self:end;padding:16mm 14mm 8mm;min-width:0;overflow:hidden}
+.cv-kind{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:.9em;color:var(--muted);margin-bottom:5mm}
+.cv-brand{font-family:var(--display);font-size:4.6em;line-height:1;font-weight:400}
+.cv-collection{font-family:var(--display);font-size:1.7em;margin-top:3mm}
+.cv-tagline{margin-top:4mm;font-size:1.15em;color:var(--muted);max-width:110mm}
+.cv-meta{grid-area:meta;padding:6mm 14mm 14mm;display:grid;gap:6mm;align-content:end;min-width:0;overflow:hidden}
+.cv-intro{font-size:1.15em;max-width:105mm;color:var(--muted)}
+.terms dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 6mm}
+.terms dt{font-family:var(--label);font-size:.76em;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.6mm}
+.terms dd{font-size:1.02em}
+.terms-note{margin-top:3mm;color:var(--muted);font-size:.92em}
+.contact{font-style:normal;display:flex;flex-wrap:wrap;gap:1mm 5mm;color:var(--muted)}
+.page.opener{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig text"}
+.or-portrait .page.opener{grid-template-columns:1fr;grid-template-rows:minmax(0,1.45fr) minmax(0,1fr);grid-template-areas:"fig" "text"}
+.op-fig{grid-area:fig;min-height:0;background:var(--tile);padding:12mm}
+.op-fig .ph{height:100%}
+.op-text{grid-area:text;padding:14mm;display:flex;flex-direction:column;gap:3mm;min-height:0;overflow:hidden}
+.op-n{font-family:var(--label);letter-spacing:.14em;color:var(--muted)}
+.op-title{font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.op-intro{font-size:1.2em;max-width:120mm}
+.op-label{margin-top:auto;font-family:var(--label);font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.op-list{list-style:none;columns:2;column-gap:6mm}
+.op-list li{break-inside:avoid;padding:.6mm 0;border-bottom:.2mm solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.page.back{place-items:center}
+.bk-inner{width:min(150mm,80%);display:grid;gap:6mm;text-align:center;justify-items:center}
+.bk-kind{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.bk-brand{font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.bk-collection{font-size:1.3em}
+.bk-inner .terms dl{text-align:start}
+.bk-inner .contact{justify-content:center}
+
+/* contents */
+.ct{height:calc(100% - 1mm);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:6mm 14mm;grid-template-areas:"title title" "list side"}
+.fmt-lookbook .ct{grid-template-columns:1fr;grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"title" "list" "side"}
+.fmt-lookbook .ct-side{align-self:end;max-width:120mm}
+.fmt-lookbook .ct-intro{font-family:var(--display);font-size:1.9em;line-height:1.25}
+.or-portrait .page.opener{grid-template-rows:minmax(0,1.7fr) minmax(0,1fr)}
+.ct-title{grid-area:title;font-family:var(--display);font-size:4em;line-height:1;font-weight:400}
+.ct-list{grid-area:list;list-style:none;align-self:start}
+.ct-list li{display:grid;grid-template-columns:12mm minmax(0,1fr) auto 14mm;align-items:baseline;gap:4mm;padding:3.2mm 0;border-bottom:.25mm solid var(--line)}
+.ct-n{font-family:var(--label);color:var(--muted)}
+.ct-name{font-family:var(--display);font-size:1.9em;line-height:1.1}
+.ct-count{color:var(--muted);font-size:.92em}
+.ct-page{text-align:end;font-variant-numeric:tabular-nums;font-size:1.3em}
+.ct-side{grid-area:side;display:grid;gap:5mm;align-content:start}
+.ct-intro{font-size:1.2em;line-height:1.45}
+.ct-prices{color:var(--muted)}
+
+/* lookbook item pages */
+.lb{height:100%;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:7mm}
+.or-landscape .lb{grid-template-rows:1fr;grid-template-columns:repeat(2,minmax(0,1fr))}
+.lb-item{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:7mm;min-height:0}
+.or-landscape .lb-item{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+.lb-fig{position:relative;background:var(--tile);min-height:0;padding:6mm}
+.lb-fig .ph{height:100%}
+.lb-text{display:flex;flex-direction:column;gap:2.2mm;justify-content:center;min-width:0;min-height:0;overflow:hidden}
+.lb-sku{font-family:var(--label);font-size:.82em;letter-spacing:.1em;color:var(--muted)}
+.lb-name{font-family:var(--display);font-size:2.3em;line-height:1.05;font-weight:400}
+.lb-desc{font-size:1.12em;line-height:1.45}
+.lb-text .prices{font-size:1.2em}
+.lb-tags{display:flex;flex-wrap:wrap;gap:1.2mm;color:var(--muted)}
+.lb-tags span::before{content:"#"}
+
+/* price list */
+.pl-intro{height:32mm;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8mm;align-items:start;overflow:hidden}
+.pl-intro .terms dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pl-kind{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.8em;color:var(--muted)}
+.pl-brand{font-family:var(--display);font-size:2.6em;line-height:1.05;font-weight:400}
+.pl-collection{color:var(--muted)}
+.pl-table,.of-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.pl-table th,.pl-table td{height:6.2mm;padding:0 1.6mm;text-align:start;vertical-align:middle;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:.2mm solid var(--line)}
+.pl-table thead th{height:7mm;font-family:var(--label);font-weight:400;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:.35mm solid var(--ink)}
+.pl-table .pl-sec th{height:8mm;vertical-align:bottom;padding-bottom:1mm;font-family:var(--display);font-weight:400;font-size:1.35em;border-bottom:.3mm solid var(--ink)}
+.pl-num{text-align:end !important;font-variant-numeric:tabular-nums}
+.pl-sku{font-family:var(--label);color:var(--muted);font-size:.9em}
+.pl-col .sw{width:2.4mm;height:2.4mm;margin-inline-end:.6mm;vertical-align:-.3mm}
+.pl-col span:not(.sw){color:var(--muted);margin-inline-start:.6mm}
+.flag{font-family:var(--label);font-size:.7em;letter-spacing:.08em;text-transform:uppercase;margin-inline-start:1.6mm;padding:.2em .45em;background:var(--accent);color:var(--accent-ink)}
+.flag.f-best{background:var(--ink);color:var(--paper)}
+.w-sku{width:10%}.w-name{width:30%}.w-col{width:22%}.w-size{width:12%}.w-moq{width:6%}.w-money{width:10%}
+.or-landscape .w-name{width:25%}
+
+/* order form */
+.of-top{height:36mm;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:8mm;align-items:start;overflow:hidden}
+.of-kind{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.8em;color:var(--muted)}
+.of-brand{font-family:var(--display);font-size:2.3em;line-height:1.05;font-weight:400}
+.of-collection{color:var(--muted)}
+.of-buyer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4mm 5mm}
+.field{display:flex;flex-direction:column;gap:.6mm;min-width:0}
+.field.wide{grid-column:span 2}
+.field span{font-family:var(--label);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.field i{display:block;height:5.4mm;border-bottom:.25mm solid var(--ink)}
+.of-table th,.of-table td{height:10.4mm;padding:0 1.4mm;text-align:start;vertical-align:middle;border-bottom:.2mm solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.of-table thead th{height:8mm;font-family:var(--label);font-weight:400;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:.35mm solid var(--ink)}
+.of-table .of-sec th{height:8mm;vertical-align:bottom;padding-bottom:1mm;font-family:var(--display);font-weight:400;font-size:1.25em;border-bottom:.3mm solid var(--ink)}
+.of-sku{font-family:var(--label);font-size:.88em;color:var(--muted)}
+.of-name span{display:block;overflow:hidden;text-overflow:ellipsis}
+.of-name small{display:block;color:var(--muted);font-size:.8em}
+.of-more .of-name span{opacity:.45}
+.of-col .sw{width:2.6mm;height:2.6mm;margin-inline-end:1mm;vertical-align:-.3mm}
+.of-num{text-align:end !important;font-variant-numeric:tabular-nums}
+.of-blank{border-inline-start:.2mm solid var(--line)}
+.boxes{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1mm;max-width:calc(var(--n) * 8.5mm)}
+.box{position:relative;display:block;height:7.4mm;border:.25mm solid var(--ink);background:var(--paper)}
+.box small{position:absolute;top:.4mm;inset-inline-start:.7mm;font-family:var(--label);font-size:.66em;line-height:1;color:var(--muted)}
+.of-table .w-sku{width:12%}.of-table .w-name{width:21%}.of-table .w-col{width:15%}.of-table .w-boxes{width:28%}.of-table .w-money{width:9.5%}.of-table .w-qty{width:5%}
+.of-totals{height:44mm;margin-top:2mm;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10mm;align-items:start;overflow:hidden}
+.of-sign{display:grid;gap:4mm}
+.of-sign .terms dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.of-sig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5mm}
+.of-sums{display:grid;gap:1.6mm}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) 34mm;align-items:end;gap:3mm}
+.sum span{font-family:var(--label);font-size:.8em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:end}
+.sum i{display:block;height:6.6mm;border-bottom:.25mm solid var(--ink)}
+.sum.grand span{color:var(--ink);font-weight:700}
+.sum.grand i{border-bottom-width:.6mm}
+.of-cur{text-align:end;color:var(--muted);font-size:.85em}
+.muted{color:var(--muted)}
+
+/* preview */
+.preview{display:flex;flex-direction:column;gap:36px;align-items:center}
+.pv{display:flex;flex-direction:column;gap:10px;align-items:center}
+.pv figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1e2024}
+.pv figcaption span{color:#555a60;font-weight:400}
+.pv-pages{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:24px}
+.pv-pages .page{zoom:.42}
+
+@media print{
+  body{background:none;padding:0}
+  .doc{display:block}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-noir{--paper:#12100e;--ink:#efe7d8;--muted:#a69c8b;--line:#3b342c;--accent:#c9a45c;--accent-ink:#12100e;--tile:#1c1915;
+  --display:"Cormorant Garamond","Cormorant","Didot",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;--text:"Tenor Sans","Gill Sans","Optima",sans-serif;--label:"Tenor Sans","Gill Sans","Optima",sans-serif}
+.theme-noir .page{font-size:calc(var(--fs,1) * 7.3pt);box-shadow:inset 0 0 0 4mm var(--paper),inset 0 0 0 4.25mm rgba(201,164,92,.55),0 18px 40px rgba(0,0,0,.3)}
+.theme-noir .pg-head{justify-content:center;flex-direction:column;align-items:center;gap:1mm;text-align:center}
+.theme-noir .pg-section{font-family:var(--display);font-style:italic;font-size:1.9em;line-height:1;color:var(--accent)}
+.theme-noir .pg-brand{font-size:.78em;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+.theme-noir .pg-foot{justify-content:center;gap:6mm;font-size:.78em;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.theme-noir .pg-num{color:var(--accent)}
+.theme-noir .card{text-align:center}
+.theme-noir .c-img{border-radius:50% 50% 0 0 / 34% 34% 0 0;background:var(--tile);box-shadow:inset 0 0 0 .25mm rgba(201,164,92,.45)}
+.theme-noir .c-img .pic{padding:8% 10% 4%}
+.theme-noir .c-text{align-items:center;gap:.9mm}
+.theme-noir .c-sku{letter-spacing:.3em;font-size:.72em;color:var(--accent)}
+.theme-noir .c-name{font-weight:400;font-size:1.62em;line-height:1.05}
+.theme-noir .c-desc{font-size:.94em}
+.theme-noir .swatches,.theme-noir .sizes,.theme-noir .prices{justify-content:center}
+.theme-noir .sw{box-shadow:0 0 0 .2mm rgba(239,231,216,.4)}
+.theme-noir .sizes span{border-color:var(--line)}
+.theme-noir .pr dd{font-family:var(--display);font-size:1.3em;font-weight:500}
+.theme-noir .pr dt{font-size:.66em;letter-spacing:.22em}
+.theme-noir .badges{inset-inline-start:50%;transform:translateX(-50%);top:auto;bottom:2mm;flex-wrap:nowrap}
+.theme-noir .badge{background:var(--paper);color:var(--accent);border:.2mm solid var(--accent);letter-spacing:.24em;font-size:.6em;white-space:nowrap}
+.theme-noir .badge.b-best{background:var(--accent);color:var(--paper)}
+.theme-noir .ph{background:transparent;color:var(--muted)}
+.theme-noir .ph-mark{font-style:italic;font-weight:300;color:var(--accent);font-size:4.4em}
+.theme-noir .page.cover{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"art" "text" "meta";text-align:center;padding:14mm 18mm 12mm}
+.theme-noir.or-landscape .page.cover{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"art text" "art meta";padding:14mm}
+.theme-noir .cv-art{background:transparent;padding:0 6mm}
+.theme-noir .cv-fig{background:var(--tile);border-radius:50% 50% 0 0 / 30% 30% 0 0;box-shadow:inset 0 0 0 .25mm rgba(201,164,92,.5);padding:14% 0 4%}
+.theme-noir .g-note{text-align:center;grid-template-columns:1fr;justify-items:center;gap:3mm}
+.theme-noir .g-n{color:var(--accent)}
+.theme-noir .g-title{font-weight:300;letter-spacing:.06em}
+.theme-noir .g-side{max-width:110mm}
+.theme-noir .cv-art.n3{grid-template-columns:1fr 1.3fr 1fr;grid-template-rows:1fr;align-items:end}
+.theme-noir .cv-art.n3 .cv-fig:first-child{grid-column:2;grid-row:1}
+.theme-noir .cv-art.n3 .cv-fig{height:78%}
+.theme-noir .cv-art.n3 .cv-fig:first-child{height:100%}
+.theme-noir .cv-text{padding:8mm 0 4mm;align-self:center}
+.theme-noir .cv-kind{color:var(--accent);letter-spacing:.42em;font-size:.8em}
+.theme-noir .cv-brand{font-weight:300;font-size:5em;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.theme-noir .cv-collection{font-style:italic;font-size:2em;color:var(--accent)}
+.theme-noir .cv-tagline{margin-inline:auto}
+.theme-noir .cv-meta{padding:4mm 0 0;justify-items:center}
+.theme-noir .terms dl{border-top:.2mm solid var(--accent);border-bottom:.2mm solid var(--accent);padding:3mm 0;text-align:center}
+.theme-noir .terms dt{letter-spacing:.24em;font-size:.66em}
+.theme-noir .terms dd{font-family:var(--display);font-size:1.25em}
+.theme-noir .contact{justify-content:center;letter-spacing:.06em}
+.theme-noir .ct{text-align:center}
+.theme-noir .ct-title{font-style:italic;font-weight:300;color:var(--accent)}
+.theme-noir .ct-list li{border-bottom:.2mm solid var(--line);text-align:start}
+.theme-noir .ct-name{font-weight:400;letter-spacing:.04em}
+.theme-noir .ct-n,.theme-noir .ct-page{color:var(--accent);font-family:var(--display);font-size:1.5em}
+.theme-noir .ct-side{text-align:start}
+.theme-noir .page.opener{padding:14mm}
+.theme-noir .op-fig{border-radius:50% 50% 0 0 / 30% 30% 0 0;box-shadow:inset 0 0 0 .25mm rgba(201,164,92,.5);padding:14mm 10mm 8mm}
+.theme-noir .op-text{text-align:center;align-items:center;justify-content:center}
+.theme-noir .op-n{color:var(--accent);letter-spacing:.4em}
+.theme-noir .op-title{font-weight:300;letter-spacing:.12em;text-transform:uppercase;font-size:3.8em}
+.theme-noir .op-intro{font-family:var(--display);font-style:italic;font-size:1.6em;line-height:1.3;color:var(--ink)}
+.theme-noir .op-label{margin-top:4mm;color:var(--accent)}
+.theme-noir .op-list li{border-bottom-color:var(--line)}
+.theme-noir .lb-fig{border-radius:50% 50% 0 0 / 30% 30% 0 0;box-shadow:inset 0 0 0 .25mm rgba(201,164,92,.5);padding:8mm 6mm 4mm}
+.theme-noir .lb-text{align-items:center;text-align:center}
+.theme-noir .lb-name{font-weight:300;font-size:2.7em}
+.theme-noir .lb-sku{color:var(--accent);letter-spacing:.3em}
+.theme-noir .lb-tags{justify-content:center}
+.theme-noir .bk-brand{font-weight:300;letter-spacing:.14em;text-transform:uppercase}
+.theme-noir .bk-kind{color:var(--accent);letter-spacing:.4em}
+.theme-noir .bk-collection{font-family:var(--display);font-style:italic;color:var(--accent);font-size:1.8em}
+.theme-noir .pl-table thead th,.theme-noir .of-table thead th{border-bottom:.2mm solid var(--accent)}
+.theme-noir .pl-sec th,.theme-noir .of-sec th{color:var(--accent);font-style:italic;border-bottom:.2mm solid var(--line) !important}
+.theme-noir .pl-brand,.theme-noir .of-brand{font-weight:300;letter-spacing:.1em;text-transform:uppercase}
+.theme-noir .pl-money,.theme-noir .of-num{font-family:var(--display);font-size:1.15em}
+.theme-noir .field i,.theme-noir .sum i{border-bottom-color:var(--accent)}
+.theme-noir .box{background:transparent;border-color:rgba(201,164,92,.7)}
+.theme-noir .flag{background:transparent;color:var(--accent);border:.2mm solid var(--accent)}
+.theme-noir .flag.f-best{background:var(--accent);color:var(--paper)}
+
+</style>
+</head>
+<body>
+<main class="doc theme-noir fmt-linesheet or-portrait" data-pages="7">
+<section class="page bleed cover cover-linesheet">
+<div class="cv-art n3"><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTI4IiB5PSIxMzgiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9IiMyYTI4MjgiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTUwIiByeD0iNjYiIHJ5PSIxMCIgZmlsbD0iIzk1OTQ5NCIgb3BhY2l0eT0iLjkiLz4KPHJlY3QgeD0iMTQ4IiB5PSIyMTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iNzAiIHJ4PSIyIiBmaWxsPSIjZWZlN2Q4Ii8+PHJlY3QgeD0iMTY4IiB5PSIyMzIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHJlY3QgeD0iMTc4IiB5PSIyNDYiIHdpZHRoPSI0NCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+PHJlY3QgeD0iMTg2IiB5PSIyNTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+CjxyZWN0IHg9IjE0MCIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTYwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE1MCIgeDI9IjIwMCIgeTI9IjEzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTI4KSBzY2FsZSgxKSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPgo8L3N2Zz4K" alt="Nocturne"></figure><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMyMCIgcng9IjgwIiByeT0iMTQiIGZpbGw9IiNiODk1NWEiLz48cmVjdCB4PSIxNTAiIHk9IjMwMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2EzODM0YyIvPgo8cmVjdCB4PSIxNjQiIHk9IjEwNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIwMCIgcng9IjQiIGZpbGw9IiNlY2U0ZDIiLz48cmVjdCB4PSIyMTQiIHk9IjEyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE4MCIgcng9IjQiIGZpbGw9IiM1YzFmMjIiLz4KPHJlY3QgeD0iMTY4IiB5PSIxMTAiIHdpZHRoPSI1IiBoZWlnaHQ9IjE5MCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGxpbmUgeDE9IjE3NSIgeTE9IjEwNCIgeDI9IjE3NSIgeTI9Ijg4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjIyNSIgeTE9IjEyNCIgeDI9IjIyNSIgeTI9IjEwOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3NSA4Nikgc2NhbGUoMC44KSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNSAxMDYpIHNjYWxlKDAuOCkiPjxwYXRoIGQ9Ik0wIC0zNCBDIDEyIC0xOCAxNCAtNiAwIDQgQyAtMTQgLTYgLTEyIC0xOCAwIC0zNCBaIiBmaWxsPSIjZjJhOTNiIi8+PHBhdGggZD0iTTAgLTIwIEMgNiAtMTEgNiAtNCAwIDEgQyAtNiAtNCAtNiAtMTEgMCAtMjAgWiIgZmlsbD0iI2ZmZjFjMiIvPjwvZz4KPC9zdmc+Cg==" alt="Dinner Tapers"></figure><figure class="cv-fig"><img class="cv-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTI4IiB5PSIxMzgiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9IiM1YjVmNjMiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTUwIiByeD0iNjYiIHJ5PSIxMCIgZmlsbD0iI2FkYWZiMSIgb3BhY2l0eT0iLjkiLz4KPHJlY3QgeD0iMTQ4IiB5PSIyMTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iNzAiIHJ4PSIyIiBmaWxsPSIjZWZlN2Q4Ii8+PHJlY3QgeD0iMTY4IiB5PSIyMzIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHJlY3QgeD0iMTc4IiB5PSIyNDYiIHdpZHRoPSI0NCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+PHJlY3QgeD0iMTg2IiB5PSIyNTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+CjxyZWN0IHg9IjE0MCIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTYwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE1MCIgeDI9IjIwMCIgeTI9IjEzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTI4KSBzY2FsZSgxKSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPgo8L3N2Zz4K" alt="Salt Garden"></figure></div>
+<div class="cv-text"><p class="cv-kind">Wholesale line sheet</p><h1 class="cv-brand" dir="ltr">Vesper &amp; Wick</h1><p class="cv-collection" dir="ltr">Nocturne Collection</p><p class="cv-tagline" dir="ltr">Hand-poured candles for the hours after dark.</p></div>
+<div class="cv-meta"><div class="terms"><dl><div><dt>Minimum order</dt><dd dir="auto">£250.00</dd></div><div><dt>Lead time</dt><dd dir="ltr">Dispatched in 7 working days</dd></div><div><dt>Payment</dt><dd dir="ltr">Pro forma for the first order, then 30 days</dd></div><div><dt>Shipping</dt><dd dir="ltr">Free UK delivery over £400</dd></div><div><dt>Currency</dt><dd dir="ltr">GBP</dd></div></dl></div><address class="contact"><span dir="ltr">Vesper &amp; Wick trade</span><span dir="ltr">Unit 6, Arch Yard, London</span><span dir="auto">07700 900318</span><span dir="ltr">trade@vesperwick.example</span><span dir="ltr">vesperwick.example</span></address></div>
+</section>
+<section class="page contents">
+<header class="pg-head"><p class="pg-section" dir="ltr">Contents</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="ct"><h2 class="ct-title">Contents</h2><ol class="ct-list"><li><span class="ct-n">01</span><span class="ct-name" dir="ltr">Candles</span><span class="ct-count">4 products</span><span class="ct-page">3</span></li><li><span class="ct-n">02</span><span class="ct-name" dir="ltr">Tapers</span><span class="ct-count">3 products</span><span class="ct-page">4</span></li><li><span class="ct-n">03</span><span class="ct-name" dir="ltr">Home fragrance</span><span class="ct-count">3 products</span><span class="ct-page">5</span></li><li><span class="ct-n">—</span><span class="ct-name" dir="ltr">Order form</span><span class="ct-count"></span><span class="ct-page">6</span></li></ol><div class="ct-side"><p class="ct-intro" dir="ltr">Rapeseed wax, cotton wicks and fragrance blended in our own workshop. Every candle is poured, cured and labelled by hand.</p><p class="ct-prices">Prices in GBP. Wholesale prices exclude tax.</p></div></div></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 2 / 7</span></footer>
+</section>
+<section class="page grid-page g3x3">
+<header class="pg-head"><p class="pg-section" dir="ltr">01 Candles</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="grid" style="--cols:3;--rows:3"><aside class="g-note" style="grid-row:span 1"><div class="g-head"><p class="g-n">01</p><h2 class="g-title" dir="ltr">Candles</h2></div><div class="g-side"><p class="g-intro" dir="ltr">Container candles in black, amber and smoke glass. Each one burns for about 45 hours.</p><p class="g-count">4 products</p></div></aside><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTI4IiB5PSIxMzgiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9IiMyYTI4MjgiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTUwIiByeD0iNjYiIHJ5PSIxMCIgZmlsbD0iIzk1OTQ5NCIgb3BhY2l0eT0iLjkiLz4KPHJlY3QgeD0iMTQ4IiB5PSIyMTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iNzAiIHJ4PSIyIiBmaWxsPSIjZWZlN2Q4Ii8+PHJlY3QgeD0iMTY4IiB5PSIyMzIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHJlY3QgeD0iMTc4IiB5PSIyNDYiIHdpZHRoPSI0NCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+PHJlY3QgeD0iMTg2IiB5PSIyNTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+CjxyZWN0IHg9IjE0MCIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTYwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE1MCIgeDI9IjIwMCIgeTI9IjEzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTI4KSBzY2FsZSgxKSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPgo8L3N2Zz4K" alt="Nocturne"><span class="badges"><span class="badge b-best">Bestseller</span></span></figure>
+<div class="c-text"><p class="c-sku">VW-C01</p><h3 class="c-name" dir="ltr">Nocturne</h3><p class="c-desc" dir="ltr">Fig leaf, smoked cedar and black pepper in black glass.</p><p class="swatches"><span class="sw" style="--sw:#2a2828" title="Black glass"></span><span class="sw-names" dir="ltr">Black glass</span></p><p class="sizes"><span>180 g</span><span>400 g</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£18.50</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£42.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>6</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTI4IiB5PSIxMzgiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9IiM5YTVhMWUiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTUwIiByeD0iNjYiIHJ5PSIxMCIgZmlsbD0iI2NkYWQ4ZiIgb3BhY2l0eT0iLjkiLz4KPHJlY3QgeD0iMTQ4IiB5PSIyMTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iNzAiIHJ4PSIyIiBmaWxsPSIjZWZlN2Q4Ii8+PHJlY3QgeD0iMTY4IiB5PSIyMzIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHJlY3QgeD0iMTc4IiB5PSIyNDYiIHdpZHRoPSI0NCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+PHJlY3QgeD0iMTg2IiB5PSIyNTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+CjxyZWN0IHg9IjE0MCIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTYwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE1MCIgeDI9IjIwMCIgeTI9IjEzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTI4KSBzY2FsZSgxKSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPgo8L3N2Zz4K" alt="Amber Hour"></figure>
+<div class="c-text"><p class="c-sku">VW-C02</p><h3 class="c-name" dir="ltr">Amber Hour</h3><p class="c-desc" dir="ltr">Bitter orange, labdanum and a little vanilla.</p><p class="swatches"><span class="sw" style="--sw:#9a5a1e" title="Amber glass"></span><span class="sw-names" dir="ltr">Amber glass</span></p><p class="sizes"><span>180 g</span><span>400 g</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£18.50</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£42.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>6</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPHJlY3QgeD0iMTI4IiB5PSIxMzgiIHdpZHRoPSIxNDQiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9IiM1YjVmNjMiLz48ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMTUwIiByeD0iNjYiIHJ5PSIxMCIgZmlsbD0iI2FkYWZiMSIgb3BhY2l0eT0iLjkiLz4KPHJlY3QgeD0iMTQ4IiB5PSIyMTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iNzAiIHJ4PSIyIiBmaWxsPSIjZWZlN2Q4Ii8+PHJlY3QgeD0iMTY4IiB5PSIyMzIiIHdpZHRoPSI2NCIgaGVpZ2h0PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHJlY3QgeD0iMTc4IiB5PSIyNDYiIHdpZHRoPSI0NCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+PHJlY3QgeD0iMTg2IiB5PSIyNTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzIiBmaWxsPSIjOGQ4NDdhIi8+CjxyZWN0IHg9IjE0MCIgeT0iMTUwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTYwIiByeD0iNSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+PGxpbmUgeDE9IjIwMCIgeTE9IjE1MCIgeDI9IjIwMCIgeTI9IjEzMiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMTI4KSBzY2FsZSgxKSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPgo8L3N2Zz4K" alt="Salt Garden"><span class="badges"><span class="badge b-new">New</span></span></figure>
+<div class="c-text"><p class="c-sku">VW-C03</p><h3 class="c-name" dir="ltr">Salt Garden</h3><p class="c-desc" dir="ltr">Sea salt, rosemary and wet stone.</p><p class="swatches"><span class="sw" style="--sw:#5b5f63" title="Smoke glass"></span><span class="sw-names" dir="ltr">Smoke glass</span></p><p class="sizes"><span>180 g</span><span>400 g</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£18.50</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£42.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>6</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMwMCIgcng9IjEwNiIgcnk9IjI0IiBmaWxsPSIjOTM3NzQ4Ii8+PHJlY3QgeD0iOTQiIHk9IjIzMiIgd2lkdGg9IjIxMiIgaGVpZ2h0PSI2OCIgZmlsbD0iI2I4OTU1YSIvPjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIyMzIiIHJ4PSIxMDYiIHJ5PSIyNCIgZmlsbD0iI2NhYjA4MyIvPgo8ZWxsaXBzZSBjeD0iMjAwIiBjeT0iMjMyIiByeD0iOTAiIHJ5PSIxOCIgZmlsbD0iI2VmZTZkNCIvPjxsaW5lIHgxPSIyMDAiIHkxPSIyMzIiIHgyPSIyMDAiIHkyPSIyMTQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDIxMCkgc2NhbGUoMSkiPjxwYXRoIGQ9Ik0wIC0zNCBDIDEyIC0xOCAxNCAtNiAwIDQgQyAtMTQgLTYgLTEyIC0xOCAwIC0zNCBaIiBmaWxsPSIjZjJhOTNiIi8+PHBhdGggZD0iTTAgLTIwIEMgNiAtMTEgNiAtNCAwIDEgQyAtNiAtNCAtNiAtMTEgMCAtMjAgWiIgZmlsbD0iI2ZmZjFjMiIvPjwvZz4KPHJlY3QgeD0iMTA0IiB5PSIyNDYiIHdpZHRoPSIxMiIgaGVpZ2h0PSI0OCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjIiLz4KPC9zdmc+Cg==" alt="Travel Tin"></figure>
+<div class="c-text"><p class="c-sku">VW-C04</p><h3 class="c-name" dir="ltr">Travel Tin</h3><p class="c-desc" dir="ltr">A small tin of Nocturne with a lid. Burns about 20 hours.</p><p class="swatches"><span class="sw" style="--sw:#b8955a" title="Brass"></span><span class="sw-names" dir="ltr">Brass</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£7.20</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£16.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>12</dd></div></dl></div>
+</article></div></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 3 / 7</span></footer>
+</section>
+<section class="page grid-page g3x3">
+<header class="pg-head"><p class="pg-section" dir="ltr">02 Tapers</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="grid" style="--cols:3;--rows:3"><aside class="g-note" style="grid-row:span 2"><div class="g-head"><p class="g-n">02</p><h2 class="g-title" dir="ltr">Tapers</h2></div><div class="g-side"><p class="g-intro" dir="ltr">Dripless dinner candles, dipped twelve times.</p><p class="g-count">3 products</p></div></aside><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMyMCIgcng9IjgwIiByeT0iMTQiIGZpbGw9IiNiODk1NWEiLz48cmVjdCB4PSIxNTAiIHk9IjMwMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2EzODM0YyIvPgo8cmVjdCB4PSIxNjQiIHk9IjEwNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIwMCIgcng9IjQiIGZpbGw9IiNlY2U0ZDIiLz48cmVjdCB4PSIyMTQiIHk9IjEyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE4MCIgcng9IjQiIGZpbGw9IiM1YzFmMjIiLz4KPHJlY3QgeD0iMTY4IiB5PSIxMTAiIHdpZHRoPSI1IiBoZWlnaHQ9IjE5MCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGxpbmUgeDE9IjE3NSIgeTE9IjEwNCIgeDI9IjE3NSIgeTI9Ijg4IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjIyNSIgeTE9IjEyNCIgeDI9IjIyNSIgeTI9IjEwOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3NSA4Nikgc2NhbGUoMC44KSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNSAxMDYpIHNjYWxlKDAuOCkiPjxwYXRoIGQ9Ik0wIC0zNCBDIDEyIC0xOCAxNCAtNiAwIDQgQyAtMTQgLTYgLTEyIC0xOCAwIC0zNCBaIiBmaWxsPSIjZjJhOTNiIi8+PHBhdGggZD0iTTAgLTIwIEMgNiAtMTEgNiAtNCAwIDEgQyAtNiAtNCAtNiAtMTEgMCAtMjAgWiIgZmlsbD0iI2ZmZjFjMiIvPjwvZz4KPC9zdmc+Cg==" alt="Dinner Tapers"><span class="badges"><span class="badge b-best">Bestseller</span></span></figure>
+<div class="c-text"><p class="c-sku">VW-T01</p><h3 class="c-name" dir="ltr">Dinner Tapers</h3><p class="c-desc" dir="ltr">A pair of dripless tapers, 25 cm tall.</p><p class="swatches"><span class="sw" style="--sw:#ece4d2" title="Ivory"></span><span class="sw" style="--sw:#5c1f22" title="Oxblood"></span><span class="sw" style="--sw:#151414" title="Black"></span><span class="sw-names" dir="ltr">Ivory, Oxblood, Black</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£6.40</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£14.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>12</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMyMCIgcng9IjgwIiByeT0iMTQiIGZpbGw9IiNiODk1NWEiLz48cGF0aCBkPSJNMTY0IDEwNCBxOCAxMiAwIDI0IHEtOCAxMiAwIDI0IHE4IDEyIDAgMjQgcS04IDEyIDAgMjQgcTggMTIgMCAyNCBxLTggMTIgMCAyNCBxOCAxMiAwIDI0IHEtOCAxMiAwIDI0IFYzMTIgaDIyIFYxMDQgeiIgZmlsbD0iI2VjZTRkMiIvPjxwYXRoIGQ9Ik0xNjQgMTEwIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIGwyMiAxMiBtLTIyIDEyIiBzdHJva2U9IiNiZGI2YTgiIHN0cm9rZS13aWR0aD0iMyIvPjxsaW5lIHgxPSIxNzUiIHkxPSIxMDQiIHgyPSIxNzUiIHkyPSI4OCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3NSA4Nikgc2NhbGUoMC44KSI+PHBhdGggZD0iTTAgLTM0IEMgMTIgLTE4IDE0IC02IDAgNCBDIC0xNCAtNiAtMTIgLTE4IDAgLTM0IFoiIGZpbGw9IiNmMmE5M2IiLz48cGF0aCBkPSJNMCAtMjAgQyA2IC0xMSA2IC00IDAgMSBDIC02IC00IC02IC0xMSAwIC0yMCBaIiBmaWxsPSIjZmZmMWMyIi8+PC9nPjxwYXRoIGQ9Ik0yMTQgMTI0IHE4IDEyIDAgMjQgcS04IDEyIDAgMjQgcTggMTIgMCAyNCBxLTggMTIgMCAyNCBxOCAxMiAwIDI0IHEtOCAxMiAwIDI0IHE4IDEyIDAgMjQgcS04IDEyIDAgMjQgVjMxMiBoMjIgVjEyNCB6IiBmaWxsPSIjOGM5YTdmIi8+PHBhdGggZD0iTTIxNCAxMzAgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIgbDIyIDEyIG0tMjIgMTIiIHN0cm9rZT0iIzcwN2I2NiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjIyNSIgeTE9IjEyNCIgeDI9IjIyNSIgeTI9IjEwOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNSAxMDYpIHNjYWxlKDAuOCkiPjxwYXRoIGQ9Ik0wIC0zNCBDIDEyIC0xOCAxNCAtNiAwIDQgQyAtMTQgLTYgLTEyIC0xOCAwIC0zNCBaIiBmaWxsPSIjZjJhOTNiIi8+PHBhdGggZD0iTTAgLTIwIEMgNiAtMTEgNiAtNCAwIDEgQyAtNiAtNCAtNiAtMTEgMCAtMjAgWiIgZmlsbD0iI2ZmZjFjMiIvPjwvZz4KPC9zdmc+Cg==" alt="Twisted Tapers"><span class="badges"><span class="badge b-new">New</span></span></figure>
+<div class="c-text"><p class="c-sku">VW-T02</p><h3 class="c-name" dir="ltr">Twisted Tapers</h3><p class="c-desc" dir="ltr">A pair of twisted tapers, 22 cm tall.</p><p class="swatches"><span class="sw" style="--sw:#ece4d2" title="Ivory"></span><span class="sw" style="--sw:#8c9a7f" title="Sage"></span><span class="sw-names" dir="ltr">Ivory, Sage</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£7.80</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£17.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>12</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMxOCIgcng9IjExMCIgcnk9IjIwIiBmaWxsPSIjOGE3MDQ0Ii8+PGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMxMCIgcng9IjExMCIgcnk9IjIwIiBmaWxsPSIjYjg5NTVhIi8+PGVsbGlwc2UgY3g9IjIwMCIgY3k9IjMwNiIgcng9IjkwIiByeT0iMTMiIGZpbGw9IiNjYWIwODMiLz4KPHBhdGggZD0iTTE3NiAzMDYgVjIwMCBxMjQgLTggNDggMCBWMzA2IHoiIGZpbGw9IiNiODk1NWEiLz48cmVjdCB4PSIxNzAiIHk9IjE5MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iIzljN2Y0ZCIvPjxwYXRoIGQ9Ik0zMDAgMzA0IHE0MCAtNiAzNCAtMzQgcS00IC0xNCAtMTggLTEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiODk1NWEiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cmVjdCB4PSIxODIiIHk9IjIxMCIgd2lkdGg9IjgiIGhlaWdodD0iOTAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yIi8+Cjwvc3ZnPgo=" alt="Brass Taper Holder"></figure>
+<div class="c-text"><p class="c-sku">VW-T03</p><h3 class="c-name" dir="ltr">Brass Taper Holder</h3><p class="c-desc" dir="ltr">A solid brass holder with a drip dish and a finger loop.</p><p class="swatches"><span class="sw" style="--sw:#b8955a" title="Brass"></span><span class="sw-names" dir="ltr">Brass</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£22.00</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£48.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>4</dd></div></dl></div>
+</article></div></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 4 / 7</span></footer>
+</section>
+<section class="page grid-page g3x3">
+<header class="pg-head"><p class="pg-section" dir="ltr">03 Home fragrance</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="grid" style="--cols:3;--rows:3"><aside class="g-note" style="grid-row:span 2"><div class="g-head"><p class="g-n">03</p><h2 class="g-title" dir="ltr">Home fragrance</h2></div><div class="g-side"><p class="g-intro" dir="ltr">The same scents, for rooms where a flame will not do.</p><p class="g-count">3 products</p></div></aside><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGxpbmUgeDE9IjIwMCIgeTE9IjE5MCIgeDI9IjExMCIgeTI9IjYwIiBzdHJva2U9IiM1YTQzMzAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIwMCIgeTE9IjE5MCIgeDI9IjE2NCIgeTI9IjYwIiBzdHJva2U9IiM2YjUxM2EiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIwMCIgeTE9IjE5MCIgeDI9IjIyNCIgeTI9IjYwIiBzdHJva2U9IiM1YTQzMzAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIwMCIgeTE9IjE5MCIgeDI9IjI3MiIgeTI9IjYwIiBzdHJva2U9IiM2YjUxM2EiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxyZWN0IHg9IjE4MiIgeT0iMTY4IiB3aWR0aD0iMzYiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjMmEyNjIyIi8+PHBhdGggZD0iTTIwMCAxOTYgQyAyOTAgMTk2IDI4NiAzMzAgMjUwIDMzMCBIMTUwIEMxMTQgMzMwIDExMCAxOTYgMjAwIDE5NiBaIiBmaWxsPSIjMmEyODI4Ii8+CjxyZWN0IHg9IjE2MCIgeT0iMjUwIiB3aWR0aD0iODAiIGhlaWdodD0iNDQiIGZpbGw9IiNlZmU3ZDgiLz48cmVjdCB4PSIxNzYiIHk9IjI2NiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQiIGZpbGw9IiMyYTI2MjIiLz4KPC9zdmc+Cg==" alt="Reed Diffuser"></figure>
+<div class="c-text"><p class="c-sku">VW-H01</p><h3 class="c-name" dir="ltr">Reed Diffuser</h3><p class="c-desc" dir="ltr">200 ml of Nocturne with eight rattan reeds.</p><p class="swatches"><span class="sw" style="--sw:#2a2828" title="Black glass"></span><span class="sw-names" dir="ltr">Black glass</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£21.00</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£48.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>4</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><div class="ph pic" role="img" aria-label="Room Mist"><span class="ph-mark" dir="ltr">RM</span><span class="ph-name" dir="ltr">Room Mist</span></div><span class="badges"><span class="badge b-new">New</span></span></figure>
+<div class="c-text"><p class="c-sku">VW-H02</p><h3 class="c-name" dir="ltr">Room Mist</h3><p class="c-desc" dir="ltr">100 ml of Salt Garden in a glass atomiser.</p><p class="swatches"><span class="sw" style="--sw:#5b5f63" title="Smoke glass"></span><span class="sw-names" dir="ltr">Smoke glass</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£12.50</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£28.00</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>6</dd></div></dl></div>
+</article><article class="card">
+<figure class="c-img"><img class="pic" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CjxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzMzgiIHJ4PSIxMjgiIHJ5PSIxMyIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjEiLz4KPGxpbmUgeDE9IjE3NiIgeTE9IjIwMCIgeDI9IjE2MS42IiB5Mj0iMTA0IiBzdHJva2U9IiNkOWMzOWIiIHN0cm9rZS13aWR0aD0iNSIvPjxjaXJjbGUgY3g9IjE2MS42IiBjeT0iMTAwIiByPSI2IiBmaWxsPSIjMTQxMzEzIi8+PGxpbmUgeDE9IjE5MCIgeTE9IjIwMCIgeDI9IjE4NCIgeTI9IjEwOCIgc3Ryb2tlPSIjZDljMzliIiBzdHJva2Utd2lkdGg9IjUiLz48Y2lyY2xlIGN4PSIxODQiIGN5PSIxMDQiIHI9IjYiIGZpbGw9IiNjOWE0NWMiLz48bGluZSB4MT0iMjA0IiB5MT0iMjAwIiB4Mj0iMjA2LjQiIHkyPSIxMTIiIHN0cm9rZT0iI2Q5YzM5YiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iMjA2LjQiIGN5PSIxMDgiIHI9IjYiIGZpbGw9IiMxNDEzMTMiLz48bGluZSB4MT0iMjE4IiB5MT0iMjAwIiB4Mj0iMjI4LjgiIHkyPSIxMTYiIHN0cm9rZT0iI2Q5YzM5YiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iMjI4LjgiIGN5PSIxMTIiIHI9IjYiIGZpbGw9IiNjOWE0NWMiLz48bGluZSB4MT0iMjMwIiB5MT0iMjAwIiB4Mj0iMjQ4IiB5Mj0iMTIwIiBzdHJva2U9IiNkOWMzOWIiIHN0cm9rZS13aWR0aD0iNSIvPjxjaXJjbGUgY3g9IjI0OCIgY3k9IjExNiIgcj0iNiIgZmlsbD0iIzE0MTMxMyIvPgo8cmVjdCB4PSIxMzgiIHk9IjE4MCIgd2lkdGg9IjEyNCIgaGVpZ2h0PSIxNDgiIHJ4PSIxMiIgZmlsbD0iIzNhMzYzNCIgb3BhY2l0eT0iLjkyIi8+PHJlY3QgeD0iMTMyIiB5PSIxNzAiIHdpZHRoPSIxMzYiIGhlaWdodD0iMjAiIHJ4PSI2IiBmaWxsPSIjYzlhNDVjIi8+CjxyZWN0IHg9IjE1OCIgeT0iMjM2IiB3aWR0aD0iODQiIGhlaWdodD0iNTAiIGZpbGw9IiNlZmU3ZDgiLz48cmVjdCB4PSIxNzYiIHk9IjI1NiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQiIGZpbGw9IiMyYTI2MjIiLz4KPC9zdmc+Cg==" alt="Matches in a Jar"></figure>
+<div class="c-text"><p class="c-sku">VW-H03</p><h3 class="c-name" dir="ltr">Matches in a Jar</h3><p class="c-desc" dir="ltr">Sixty long matches with a strike strip on the lid.</p><p class="swatches"><span class="sw" style="--sw:#3a3634" title="Black"></span><span class="sw" style="--sw:#c9a45c" title="Gold"></span><span class="sw-names" dir="ltr">Black, Gold</span></p><dl class="prices"><div class="pr pr-ws"><dt>WHS</dt><dd>£4.10</dd></div><div class="pr pr-rt"><dt>RRP</dt><dd>£9.50</dd></div><div class="pr pr-moq"><dt>MOQ</dt><dd>12</dd></div></dl></div>
+</article></div></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 5 / 7</span></footer>
+</section>
+<section class="page orderform">
+<header class="pg-head"><p class="pg-section" dir="ltr">Order form</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="of-top"><div class="of-title"><p class="of-kind">Order form</p><h1 class="of-brand" dir="ltr">Vesper &amp; Wick</h1><p class="of-collection" dir="ltr">Nocturne Collection</p></div><div class="of-buyer"><div class="field wide"><span>Store name</span><i></i></div><div class="field"><span>Buyer</span><i></i></div><div class="field"><span>PO number</span><i></i></div><div class="field"><span>Email</span><i></i></div><div class="field"><span>Phone</span><i></i></div><div class="field wide"><span>Ship to</span><i></i></div><div class="field"><span>Deliver by</span><i></i></div><div class="field"><span>Date</span><i></i></div></div></div><table class="of-table"><colgroup><col class="w-sku"><col class="w-name"><col class="w-col"><col class="w-boxes"><col class="w-money"><col class="w-qty"><col class="w-money"></colgroup><thead><tr><th>SKU</th><th>Product</th><th>Colour</th><th>Quantity per size</th><th class="of-num">Unit</th><th class="of-num">Qty</th><th class="of-num">Total</th></tr></thead><tbody><tr class="of-sec"><th colspan="7" scope="rowgroup" dir="ltr">Candles</th></tr><tr class="of-first"><td class="of-sku">VW-C01</td><td class="of-name"><span dir="ltr">Nocturne</span><small>MOQ 6</small></td><td class="of-col"><span class="sw" style="--sw:#2a2828" title="Black glass"></span><span dir="ltr">Black glass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small>180 g</small></span><span class="box"><small>400 g</small></span></div></td><td class="of-num">£18.50</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-C02</td><td class="of-name"><span dir="ltr">Amber Hour</span><small>MOQ 6</small></td><td class="of-col"><span class="sw" style="--sw:#9a5a1e" title="Amber glass"></span><span dir="ltr">Amber glass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small>180 g</small></span><span class="box"><small>400 g</small></span></div></td><td class="of-num">£18.50</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-C03</td><td class="of-name"><span dir="ltr">Salt Garden</span><small>MOQ 6</small></td><td class="of-col"><span class="sw" style="--sw:#5b5f63" title="Smoke glass"></span><span dir="ltr">Smoke glass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small>180 g</small></span><span class="box"><small>400 g</small></span></div></td><td class="of-num">£18.50</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-C04</td><td class="of-name"><span dir="ltr">Travel Tin</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#b8955a" title="Brass"></span><span dir="ltr">Brass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£7.20</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-sec"><th colspan="7" scope="rowgroup" dir="ltr">Tapers</th></tr><tr class="of-first"><td class="of-sku">VW-T01</td><td class="of-name"><span dir="ltr">Dinner Tapers</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#ece4d2" title="Ivory"></span><span dir="ltr">Ivory</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£6.40</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-more"><td class="of-sku">VW-T01</td><td class="of-name"><span dir="ltr">Dinner Tapers</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#5c1f22" title="Oxblood"></span><span dir="ltr">Oxblood</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£6.40</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-more"><td class="of-sku">VW-T01</td><td class="of-name"><span dir="ltr">Dinner Tapers</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#151414" title="Black"></span><span dir="ltr">Black</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£6.40</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-T02</td><td class="of-name"><span dir="ltr">Twisted Tapers</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#ece4d2" title="Ivory"></span><span dir="ltr">Ivory</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£7.80</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-more"><td class="of-sku">VW-T02</td><td class="of-name"><span dir="ltr">Twisted Tapers</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#8c9a7f" title="Sage"></span><span dir="ltr">Sage</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£7.80</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-T03</td><td class="of-name"><span dir="ltr">Brass Taper Holder</span><small>MOQ 4</small></td><td class="of-col"><span class="sw" style="--sw:#b8955a" title="Brass"></span><span dir="ltr">Brass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£22.00</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-sec"><th colspan="7" scope="rowgroup" dir="ltr">Home fragrance</th></tr><tr class="of-first"><td class="of-sku">VW-H01</td><td class="of-name"><span dir="ltr">Reed Diffuser</span><small>MOQ 4</small></td><td class="of-col"><span class="sw" style="--sw:#2a2828" title="Black glass"></span><span dir="ltr">Black glass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£21.00</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-H02</td><td class="of-name"><span dir="ltr">Room Mist</span><small>MOQ 6</small></td><td class="of-col"><span class="sw" style="--sw:#5b5f63" title="Smoke glass"></span><span dir="ltr">Smoke glass</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£12.50</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-first"><td class="of-sku">VW-H03</td><td class="of-name"><span dir="ltr">Matches in a Jar</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#3a3634" title="Black"></span><span dir="ltr">Black</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£4.10</td><td class="of-blank"></td><td class="of-blank"></td></tr><tr class="of-more"><td class="of-sku">VW-H03</td><td class="of-name"><span dir="ltr">Matches in a Jar</span><small>MOQ 12</small></td><td class="of-col"><span class="sw" style="--sw:#c9a45c" title="Gold"></span><span dir="ltr">Gold</span></td><td class="of-boxes"><div class="boxes" style="--n:2"><span class="box"><small></small></span></div></td><td class="of-num">£4.10</td><td class="of-blank"></td><td class="of-blank"></td></tr></tbody></table></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 6 / 7</span></footer>
+</section>
+<section class="page orderform">
+<header class="pg-head"><p class="pg-section" dir="ltr">Order form</p><p class="pg-brand" dir="ltr">Vesper &amp; Wick · Nocturne Collection</p></header>
+<div class="pg-body"><div class="of-totals"><div class="of-sign"><div class="terms"><dl><div><dt>Minimum order</dt><dd dir="auto">£250.00</dd></div><div><dt>Lead time</dt><dd dir="ltr">Dispatched in 7 working days</dd></div><div><dt>Payment</dt><dd dir="ltr">Pro forma for the first order, then 30 days</dd></div><div><dt>Shipping</dt><dd dir="ltr">Free UK delivery over £400</dd></div></dl></div><div class="of-sig"><div class="field wide"><span>Signature</span><i></i></div><div class="field"><span>Date</span><i></i></div></div></div><div class="of-sums"><div class="sum"><span>Total units</span><i></i></div><div class="sum"><span>Subtotal</span><i></i></div><div class="sum"><span>Shipping</span><i></i></div><div class="sum grand"><span>Order total</span><i></i></div><p class="of-cur">Prices in GBP</p></div></div></div>
+<footer class="pg-foot"><span dir="ltr">vesperwick.example</span><span class="pg-num">Page 7 / 7</span></footer>
+</section>
+</main>
+<script>(function(){var BOX='.pg-body,.card,.c-text,.g-note,.lb-text,.cv-text,.cv-meta,.op-text,.bk-inner,.of-top,.pl-intro,.of-totals';
+function over(p){var bad=false;p.querySelectorAll(BOX).forEach(function(b){if(b.scrollHeight>b.clientHeight+1)bad=true;});return bad;}
+function fit(){var bad=0,min=1;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--fs','1');while(over(p)&&s>0.81){s=Math.round((s-0.04)*100)/100;p.style.setProperty('--fs',String(s));}
+p.setAttribute('data-scale',String(s));if(s<min)min=s;if(over(p))bad++;});var h=document.documentElement;h.setAttribute('data-min-scale',String(min));h.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

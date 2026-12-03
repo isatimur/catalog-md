@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>catalog-md · Turn a product spreadsheet into a catalog or line sheet</title>
+<meta name="description" content="Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/catalog-md/">
+<meta name="theme-color" content="#e8e9e4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="catalog-md: a product spreadsheet in, a catalog out">
+<meta property="og:description" content="Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF.">
+<meta property="og:url" content="https://isatimur.github.io/catalog-md/">
+<meta property="og:image" content="https://isatimur.github.io/catalog-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="catalog-md: line sheet pages in five themes, made from one product spreadsheet.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="catalog-md home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>catalog-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/catalog-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="sku">CAT-001 · agent skill · MIT</p>
+        <h1>Your product sheet, as a catalog people want to keep.</h1>
+        <p class="lede">Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF. Your coding agent reads the sheet, asks for the terms it is missing, and lays out every page.</p>
+        <ul class="swatches" aria-label="Five themes">
+          <li style="--c:#3d6f87">fjord</li>
+          <li style="--c:#e2341d">atelier</li>
+          <li style="--c:#c4a173">kraft</li>
+          <li style="--c:#c6f432">circuit</li>
+          <li style="--c:#c9a45c">noir</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/kettlerun-linesheet.html">Open a line sheet</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <a class="sheet s1" href="examples/vesper-wick-linesheet.html"><img src="shots/noir-cover.jpg" width="1191" height="1684" alt="Cover of the Vesper &amp; Wick line sheet in the noir theme: three candles in gold arches on black"></a>
+        <a class="sheet s2" href="examples/kettlerun-linesheet.html"><img src="shots/circuit-page.jpg" width="1684" height="1191" alt="A Kettlerun line sheet page in the circuit theme: bike parts in white spec modules with lime prices"></a>
+        <a class="sheet s3" href="examples/hallbo-ceramics-linesheet.html"><img src="shots/fjord-cover.jpg" width="1684" height="1191" alt="Cover of the Hallbo Ceramics line sheet in the fjord theme: a blue mug, a bowl and a bud vase on pale ash"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band ink" aria-labelledby="what-title">
+    <div class="wrap what">
+      <h2 id="what-title"><span class="num">01</span> What you get</h2>
+      <ul class="facts">
+        <li><b>A wholesale line sheet.</b> A cover with your terms, a contents page with page numbers, a product grid per category, and an order form.</li>
+        <li><b>A retail lookbook.</b> A cover, a spread for each category, and large product pages with retail prices.</li>
+        <li><b>A price list and an order form.</b> One table of every product, and quantity boxes for each colour and size with totals lines.</li>
+        <li><b>Real money maths.</b> Prices are stored as whole pence or cents and printed in your currency and number style.</li>
+        <li><b>No invented pictures.</b> Your images go in as they are. A product without one gets a clean typographic tile.</li>
+        <li><b>Any language.</b> Five languages built in, your own words for any other, and Arabic or Hebrew read right to left.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title"><span class="num">02</span> How it works</h2>
+      <ol class="steps">
+        <li>
+          <p class="step-n">Step 1</p>
+          <h3>Hand over the sheet</h3>
+          <p>Export your products as CSV: SKU, name, colours, sizes, prices, images. The usual column names just work.</p>
+          <pre class="csv"><code>sku,name,colours,wholesale_price
+HB-M01,Fika Mug,Fjord #3d6f87; Oat #d8cbb3,98</code></pre>
+        </li>
+        <li>
+          <p class="step-n">Step 2</p>
+          <h3>Answer a few questions</h3>
+          <p>The agent asks for the brand, the season, the currency and your terms. It checks every row and tells you which ones need a fix.</p>
+          <blockquote class="ask">“Make a line sheet for our autumn mugs and bowls. Minimum order 3,000 kr, lead time four weeks.”</blockquote>
+        </li>
+        <li>
+          <p class="step-n">Step 3</p>
+          <h3>Pick a theme, print</h3>
+          <p>See your own products in three themes side by side. Pick one, and get one HTML file to print or save as PDF, in A4 or US Letter.</p>
+        </li>
+      </ol>
+      <div class="formats">
+        <figure>
+          <a href="examples/ondine-row-lookbook.html"><img src="shots/lookbook.jpg" width="1191" height="1684" loading="lazy" alt="A lookbook page for Ondine Row in the atelier theme: a sweater and a cardigan with italic names and retail prices"></a>
+          <figcaption><b>Lookbook</b> Big pictures, retail prices.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/kettlerun-pricelist.html"><img src="shots/pricelist.jpg" width="1191" height="1684" loading="lazy" alt="A Kettlerun price list in the circuit theme: a table of every product with colours, sizes, minimum quantity and two prices"></a>
+          <figcaption><b>Price list</b> Every product, one table.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/papelaria-gaivota-orderform.html"><img src="shots/orderform.jpg" width="1191" height="1684" loading="lazy" alt="A Portuguese order form for Papelaria Gaivota in the kraft theme: buyer fields and quantity boxes per colour and size"></a>
+          <figcaption><b>Order form</b> A box for every colour and size.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title"><span class="num">03</span> Five themes</h2>
+      <p class="section-lede">Each theme has its own typefaces and its own layout. Every image here is a real page from the engine. Open one to see the whole catalog.</p>
+      <div class="themes">
+        <article class="theme">
+          <a href="examples/hallbo-ceramics-linesheet.html"><img src="shots/fjord-page.jpg" width="1684" height="1191" loading="lazy" alt="Fjord theme: Hallbo Ceramics vases on ash tiles with light geometric type and blue wholesale prices"></a>
+          <h3><span class="dot" style="--c:#3d6f87"></span>fjord</h3>
+          <p>Scandinavian homeware. Light geometric type, cool paper, a lot of air.</p>
+        </article>
+        <article class="theme">
+          <a href="examples/ondine-row-linesheet.html"><img src="shots/atelier-page.jpg" width="1684" height="1191" loading="lazy" alt="Atelier theme: Ondine Row shirts with italic Didone names, red style numbers and thick black rules"></a>
+          <h3><span class="dot" style="--c:#e2341d"></span>atelier</h3>
+          <p>Fashion editorial. Giant Didone capitals and one red mark.</p>
+        </article>
+        <article class="theme">
+          <a href="examples/papelaria-gaivota-linesheet.html"><img src="shots/kraft-page.jpg" width="1684" height="1191" loading="lazy" alt="Kraft theme: Papelaria Gaivota stationery on hang-tag cards over brown kraft paper with blue ink stamps"></a>
+          <h3><span class="dot" style="--c:#c4a173"></span>kraft</h3>
+          <p>Craft and maker goods. Hang-tag cards and rubber stamps.</p>
+        </article>
+        <article class="theme">
+          <a href="examples/kettlerun-linesheet.html"><img src="shots/circuit-page.jpg" width="1684" height="1191" loading="lazy" alt="Circuit theme: Kettlerun bike accessories in white spec modules with mono SKUs and lime prices"></a>
+          <h3><span class="dot" style="--c:#c6f432"></span>circuit</h3>
+          <p>Tech accessories. A spec sheet with one lime signal.</p>
+        </article>
+        <article class="theme">
+          <a href="examples/vesper-wick-linesheet.html"><img src="shots/noir-page.jpg" width="1191" height="1684" loading="lazy" alt="Noir theme: Vesper &amp; Wick candles in gold-lined arches on warm black, names in spaced serif"></a>
+          <h3><span class="dot" style="--c:#c9a45c"></span>noir</h3>
+          <p>Luxury dark. Gold hairlines, arched frames, centred calm.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title"><span class="num">04</span> Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/catalog-md
+/plugin install catalog-md@catalog-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, with skills.sh</h3>
+          <pre><code>npx skills add isatimur/catalog-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/catalog-md render catalog.json --format linesheet</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title"><span class="num">05</span> Examples</h2>
+      <p class="section-lede">Five invented brands with invented products. The product pictures are simple shapes drawn for the examples.</p>
+      <table class="ex">
+        <thead><tr><th scope="col">Brand</th><th scope="col">Theme</th><th scope="col">Open</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Hallbo Ceramics <small>stoneware, SEK</small></th><td>fjord</td><td><a href="examples/hallbo-ceramics-linesheet.html">line sheet</a> <a href="examples/hallbo-ceramics-lookbook.html">lookbook</a> <a href="examples/hallbo-ceramics-pricelist.html">price list</a> <a href="examples/hallbo-ceramics-orderform.html">order form</a></td></tr>
+          <tr><th scope="row">Ondine Row <small>apparel, USD</small></th><td>atelier</td><td><a href="examples/ondine-row-linesheet.html">line sheet</a> <a href="examples/ondine-row-lookbook.html">lookbook</a> <a href="examples/ondine-row-pricelist.html">price list</a> <a href="examples/ondine-row-orderform.html">order form</a></td></tr>
+          <tr><th scope="row">Papelaria Gaivota <small>stationery, EUR, in Portuguese</small></th><td>kraft</td><td><a href="examples/papelaria-gaivota-linesheet.html">line sheet</a> <a href="examples/papelaria-gaivota-lookbook.html">lookbook</a> <a href="examples/papelaria-gaivota-pricelist.html">price list</a> <a href="examples/papelaria-gaivota-orderform.html">order form</a></td></tr>
+          <tr><th scope="row">Kettlerun <small>bike accessories, EUR</small></th><td>circuit</td><td><a href="examples/kettlerun-linesheet.html">line sheet</a> <a href="examples/kettlerun-lookbook.html">lookbook</a> <a href="examples/kettlerun-pricelist.html">price list</a> <a href="examples/kettlerun-orderform.html">order form</a></td></tr>
+          <tr><th scope="row">Vesper &amp; Wick <small>candles, GBP</small></th><td>noir</td><td><a href="examples/vesper-wick-linesheet.html">line sheet</a> <a href="examples/vesper-wick-lookbook.html">lookbook</a> <a href="examples/vesper-wick-pricelist.html">price list</a> <a href="examples/vesper-wick-orderform.html">order form</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>catalog-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/catalog-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/catalog-md.schema.json",
+  "brand": "Ondine Row",
+  "collection": "Resort 2028",
+  "tagline": "Clothes cut in small runs from deadstock cloth and organic yarn.",
+  "intro": "Resort 2028 is a capsule of fourteen pieces in ink, bone and kelp. Each style is cut in a run of three hundred or fewer.",
+  "contact": {
+    "name": "Ondine Row wholesale",
+    "email": "wholesale@ondinerow.example",
+    "phone": "+1 212 555 0142",
+    "website": "ondinerow.example",
+    "address": "Studio 3, 41 Mercer Workshop, New York"
+  },
+  "currency": "USD",
+  "locale": "en-US",
+  "terms": {
+    "minimum_order": 1500,
+    "lead_time": "Ships from 15 January 2028",
+    "payment": "50% deposit, balance before shipping",
+    "shipping": "FOB New York"
+  },
+  "sections": [
+    { "category": "Knitwear", "intro": "Organic merino from one mill, knitted to a dense gauge so it wears for years." },
+    { "category": "Shirts", "intro": "Deadstock poplin and linen in short runs." },
+    { "category": "Trousers", "intro": "High waists, deep pleats, a straight leg." },
+    { "category": "Accessories", "intro": "Made from the cloth left over from the rest of the collection." }
+  ],
+  "products": "products.csv",
+  "theme": "atelier",
+  "format": "lookbook"
+}

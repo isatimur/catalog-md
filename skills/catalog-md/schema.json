@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://isatimur.github.io/catalog-md/catalog-md.schema.json",
+  "title": "catalog-md catalog",
+  "description": "One product catalog: the brand, terms and contact in JSON, and the products in a CSV file or an inline list.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["brand", "currency", "products"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "brand": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The brand or business name." },
+    "collection": { "type": "string", "maxLength": 60, "description": "Season or collection, such as \"Autumn / Winter 2027\"." },
+    "tagline": { "type": "string", "maxLength": 120 },
+    "intro": { "type": "string", "maxLength": 600, "description": "A short paragraph for the contents page." },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 120 },
+        "website": { "type": "string", "maxLength": 120 },
+        "address": { "type": "string", "maxLength": 120 }
+      }
+    },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217 code: GBP, EUR, USD, SEK, JPY." },
+    "locale": { "type": "string", "description": "Number and money format, such as en-GB, pt-PT or sv-SE. Default: lang, then en." },
+    "lang": { "type": "string", "description": "Language of the fixed words on the page: en, pt, es, fr or de built in; any other with labels. ar, he, fa and ur read right to left." },
+    "terms": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minimum_order": { "type": ["string", "number"], "description": "A number such as 300 (formatted as money) or free text." },
+        "lead_time": { "type": "string", "maxLength": 160 },
+        "payment": { "type": "string", "maxLength": 160 },
+        "shipping": { "type": "string", "maxLength": 160 },
+        "notes": { "type": "string", "maxLength": 160 }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "description": "Order and intros for the categories. Categories not listed follow in the order they first appear.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["category"],
+        "properties": {
+          "category": { "type": "string", "minLength": 1 },
+          "intro": { "type": "string", "maxLength": 400 }
+        }
+      }
+    },
+    "products": {
+      "description": "A CSV file path relative to this JSON, or a list of product objects with the same columns.",
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sku": { "type": "string", "maxLength": 32 },
+              "name": { "type": "string", "maxLength": 70 },
+              "category": { "type": "string", "maxLength": 40 },
+              "description": { "type": "string", "maxLength": 240 },
+              "colours": { "type": ["string", "array"] },
+              "sizes": { "type": ["string", "array"] },
+              "wholesale_price": { "type": ["string", "number"] },
+              "retail_price": { "type": ["string", "number"] },
+              "moq": { "type": ["string", "integer"] },
+              "image": { "type": "string" },
+              "tags": { "type": ["string", "array"] },
+              "new": { "type": ["string", "boolean"] },
+              "bestseller": { "type": ["string", "boolean"] }
+            },
+            "required": ["sku", "name"]
+          }
+        }
+      ]
+    },
+    "theme": { "enum": ["fjord", "atelier", "kraft", "circuit", "noir"] },
+    "paper": { "enum": ["a4", "letter"] },
+    "orientation": { "enum": ["landscape", "portrait"] },
+    "format": { "enum": ["linesheet", "lookbook", "pricelist", "orderform"] },
+    "prices": { "enum": ["wholesale", "retail", "both", "none"] },
+    "labels": {
+      "type": "object",
+      "description": "Override any fixed word on the page, such as { \"contents\": \"Inhalt\" }.",
+      "additionalProperties": { "type": "string", "maxLength": 40 }
+    }
+  }
+}

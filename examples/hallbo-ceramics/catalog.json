@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/catalog-md.schema.json",
+  "brand": "Hallbo Ceramics",
+  "collection": "Autumn / Winter 2027",
+  "tagline": "Stoneware thrown and glazed by hand in a two-wheel studio.",
+  "intro": "Every piece is thrown on the wheel, dipped in our own glazes and fired to 1,280 °C. We make small runs, so a glaze shifts a little from batch to batch.",
+  "contact": {
+    "name": "Hallbo Ceramics trade desk",
+    "email": "trade@hallbo.example",
+    "phone": "+44 7700 900214",
+    "website": "hallbo.example",
+    "address": "Verkstadsgatan 4, Göteborg"
+  },
+  "currency": "SEK",
+  "locale": "sv-SE",
+  "lang": "en",
+  "terms": {
+    "minimum_order": "3000",
+    "lead_time": "4 to 6 weeks from order",
+    "payment": "30 days net after the first order",
+    "shipping": "Free across the EU over 8 000 kr",
+    "notes": "Glazes vary from piece to piece. We pack every order in recycled paper."
+  },
+  "sections": [
+    { "category": "Mugs & cups", "intro": "Thrown thin, with a wide foot and a rim that sits well on the lip." },
+    { "category": "Bowls", "intro": "From a breakfast bowl to a serving bowl for the middle of the table." },
+    { "category": "Vases", "intro": "Bottle shapes and small bud vases, glazed inside so they hold water." },
+    { "category": "Plates", "intro": "Wide rims and a flat centre. Oven safe to 220 °C." }
+  ],
+  "products": "products.csv",
+  "theme": "fjord",
+  "format": "linesheet"
+}

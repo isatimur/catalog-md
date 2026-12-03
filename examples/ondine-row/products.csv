@@ -1,0 +1,13 @@
+sku,name,category,description,colours,sizes,wholesale_price,retail_price,moq,image,tags,new,bestseller
+OR-K01,Harbor Crew Sweater,Knitwear,A dense merino crew with a saddle shoulder and a ribbed hem.,Ink #1f2a44; Bone #e6e1d6; Kelp #4f5b3a,XS; S; M; L; XL,98.00,245.00,4,images/OR-K01.svg,organic merino; knit,yes,yes
+OR-K02,Tide Cardigan,Knitwear,A long cardigan with horn buttons and two deep pockets.,Fog #b9bdb8; Ink #1f2a44,XS; S; M; L; XL,112.00,280.00,4,images/OR-K02.svg,organic merino,,
+OR-K03,Rib Beanie,Accessories,A fisherman rib hat with a deep turn-up.,Signal #d23c2a; Ink #1f2a44; Bone #e6e1d6,,22.00,55.00,6,images/OR-K03.svg,merino,,yes
+OR-S01,Poplin Overshirt,Shirts,A boxy shirt in striped deadstock poplin with one chest pocket.,Stripe #8ea2c0; White #f1f0eb,XS; S; M; L; XL,76.00,190.00,4,images/OR-S01.svg,deadstock; cotton,yes,
+OR-S02,Boxy Tee,Shirts,A heavy cotton tee with a dropped shoulder.,Bone #e6e1d6; Ink #1f2a44; Sage #9caf88,XS; S; M; L; XL,28.00,70.00,6,images/OR-S02.svg,organic cotton,,yes
+OR-S03,Camp Collar Shirt,Shirts,A short-sleeve linen shirt with a flat camp collar.,Kelp #4f5b3a; Sand #d2c3a3,XS; S; M; L; XL,72.00,180.00,4,images/OR-S03.svg,linen,yes,
+OR-T01,Wide Pleat Trouser,Trousers,A high-rise trouser with two deep pleats and a wide leg.,Ink #1f2a44; Stone #a59e90,24; 26; 28; 30; 32; 34,84.00,210.00,4,images/OR-T01.svg,wool blend,,
+OR-T02,Carpenter Pant,Trousers,Heavy twill with a hammer loop and a straight leg.,Indigo #2b3a63; Ecru #e7e0cf,24; 26; 28; 30; 32; 34,80.00,200.00,4,images/OR-T02.svg,cotton twill,,yes
+OR-T03,Drawstring Short,Trousers,A linen short with a drawstring waist and side pockets.,Sage #9caf88; Ink #1f2a44,XS; S; M; L; XL,52.00,130.00,4,images/OR-T03.svg,linen,yes,
+OR-A01,Market Tote,Accessories,A canvas tote cut from the trouser offcuts.,Natural #e4dccb; Ink #1f2a44,,24.00,60.00,6,images/OR-A01.svg,canvas; offcuts,,
+OR-A02,Silk Square,Accessories,A 70 cm square in washed silk.,Signal #d23c2a; Ink #1f2a44,,38.00,95.00,4,,silk,yes,
+OR-A03,Canvas Cap,Accessories,A six-panel cap with a brass buckle.,Ink #1f2a44; Ecru #e7e0cf,,22.00,55.00,6,images/OR-A03.svg,canvas,,

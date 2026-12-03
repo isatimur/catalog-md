@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/catalog-md.schema.json",
+  "brand": "Papelaria Gaivota",
+  "collection": "Coleção Outono 2027",
+  "tagline": "Papelaria feita à mão no Porto, em papel reciclado.",
+  "intro": "Cadernos cosidos à mão, envelopes dobrados um a um e carimbos de madeira. Tudo feito na nossa oficina, em pequenas tiragens.",
+  "contact": {
+    "name": "Papelaria Gaivota, revenda",
+    "email": "encomendas@gaivota.example",
+    "website": "gaivota.example",
+    "address": "Travessa da Gaivota 12, Porto"
+  },
+  "currency": "EUR",
+  "locale": "pt-PT",
+  "lang": "pt",
+  "terms": {
+    "minimum_order": "250",
+    "lead_time": "2 a 3 semanas",
+    "payment": "Transferência a 30 dias",
+    "shipping": "Portes grátis acima de 400 €",
+    "notes": "Cada caderno é cosido à mão: pequenas diferenças entre peças são normais."
+  },
+  "sections": [
+    { "category": "Cadernos", "intro": "Capas em cartão reciclado e miolo de papel de 120 g, cosido com linha de algodão." },
+    { "category": "Papel e envelopes", "intro": "Para quem ainda escreve cartas." },
+    { "category": "Escrita", "intro": "Lápis, canetas e fitas para acompanhar os cadernos." },
+    { "category": "Carimbos", "intro": "Carimbos de madeira gravados à mão." }
+  ],
+  "products": "products.csv",
+  "theme": "kraft",
+  "format": "linesheet"
+}

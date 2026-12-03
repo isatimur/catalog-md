@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/catalog-md.schema.json",
+  "brand": "Kettlerun",
+  "collection": "Commuter Kit 2027",
+  "tagline": "Small, tough parts for people who ride every day.",
+  "intro": "Lights, locks, bottles and bags for the daily ride. Every part is tested on our own commute through a wet winter before it goes in the catalog.",
+  "contact": {
+    "name": "Kettlerun dealer desk",
+    "email": "dealers@kettlerun.example",
+    "website": "kettlerun.example",
+    "address": "Unit 14, Canal Works, Dublin"
+  },
+  "currency": "EUR",
+  "locale": "en-IE",
+  "terms": {
+    "minimum_order": "600",
+    "lead_time": "Ships in 5 working days",
+    "payment": "Card, or 30 days net for approved dealers",
+    "shipping": "Free EU shipping over €1,000"
+  },
+  "sections": [
+    { "category": "Lights", "intro": "USB-C lights that clip on without tools." },
+    { "category": "Bells & locks" },
+    { "category": "Bottles & cages" },
+    { "category": "Bags & tools" }
+  ],
+  "products": "products.csv",
+  "theme": "circuit",
+  "format": "linesheet"
+}

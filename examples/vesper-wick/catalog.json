@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/catalog-md.schema.json",
+  "brand": "Vesper & Wick",
+  "collection": "Nocturne Collection",
+  "tagline": "Hand-poured candles for the hours after dark.",
+  "intro": "Rapeseed wax, cotton wicks and fragrance blended in our own workshop. Every candle is poured, cured and labelled by hand.",
+  "contact": {
+    "name": "Vesper & Wick trade",
+    "email": "trade@vesperwick.example",
+    "phone": "07700 900318",
+    "website": "vesperwick.example",
+    "address": "Unit 6, Arch Yard, London"
+  },
+  "currency": "GBP",
+  "locale": "en-GB",
+  "terms": {
+    "minimum_order": "250",
+    "lead_time": "Dispatched in 7 working days",
+    "payment": "Pro forma for the first order, then 30 days",
+    "shipping": "Free UK delivery over £400"
+  },
+  "sections": [
+    { "category": "Candles", "intro": "Container candles in black, amber and smoke glass. Each one burns for about 45 hours." },
+    { "category": "Tapers", "intro": "Dripless dinner candles, dipped twelve times." },
+    { "category": "Home fragrance", "intro": "The same scents, for rooms where a flame will not do." }
+  ],
+  "products": "products.csv",
+  "theme": "noir",
+  "format": "linesheet",
+  "orientation": "portrait"
+}

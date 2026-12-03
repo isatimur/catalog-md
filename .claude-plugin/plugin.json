@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "catalog-md",
+  "displayName": "Catalog",
+  "version": "0.1.0",
+  "description": "Turn a product spreadsheet into a catalog or wholesale line sheet you can print or send as a PDF. Line sheets, lookbooks, price lists and order forms in five themes. Install: /plugin marketplace add isatimur/catalog-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/catalog-md/",
+  "repository": "https://github.com/isatimur/catalog-md",
+  "license": "MIT",
+  "keywords": ["catalog", "line-sheet", "lookbook", "wholesale", "price-list", "order-form", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

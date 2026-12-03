@@ -1,0 +1,12 @@
+sku,name,category,description,colours,sizes,wholesale_price,retail_price,moq,image,tags,new,bestseller
+KR-L01,Beacon 800 Front Light,Lights,"800 lumens, USB-C charging, 3 hours on high. IP66.",Graphite #2f3338; Signal #c6f432,,34.00,69.00,4,images/KR-L01.svg,USB-C; IP66,yes,yes
+KR-L02,Ember Rear Light,Lights,A 60 lumen rear light with a brake sensor.,Graphite #2f3338,,14.00,29.00,6,images/KR-L02.svg,USB-C; brake sensor,,
+KR-L03,Spoke Reflectors,Lights,Four clip-on reflectors for steel spokes.,Silver #c3c7cc,,4.50,9.00,10,,pack of 4,,
+KR-B01,Ping Bell,Bells & locks,A small brass-core bell with a loud single ping.,Silver #c3c7cc; Black #16181b; Signal #c6f432,,6.20,13.00,6,images/KR-B01.svg,fits 22-31.8 mm,,
+KR-B02,Shackle U-Lock,Bells & locks,A 16 mm hardened steel shackle with a frame mount.,Black #16181b,Mini; Standard,31.00,64.00,4,images/KR-B02.svg,16 mm shackle,,
+KR-C01,Steel Bottle,Bottles & cages,600 ml double-wall bottle. Keeps water cold for 12 hours.,Glacier #9fc3d6; Graphite #2f3338; Signal #c6f432,,11.50,24.00,6,images/KR-C01.svg,600 ml; insulated,,yes
+KR-C02,Alloy Cage,Bottles & cages,A 38 g side-entry cage for small frames.,Black #16181b; Silver #c3c7cc,,7.00,15.00,6,images/KR-C02.svg,side entry,,
+KR-T01,Frame Bag,Bags & tools,A waterproof frame bag with a roll-top zip.,Black #16181b,S; M; L,24.00,49.00,4,images/KR-T01.svg,waterproof,yes,
+KR-T02,Saddle Pack,Bags & tools,A 1.2 litre wedge pack for a tube and tools.,Black #16181b; Olive #59613f,,17.00,35.00,4,images/KR-T02.svg,1.2 litre,,
+KR-T03,Multitool 12,Bags & tools,Twelve tools including a chain breaker and Torx T25.,Silver #c3c7cc,,15.50,32.00,6,images/KR-T03.svg,12 functions,yes,
+KR-T04,Tyre Levers,Bags & tools,A pair of nylon levers that hook onto a spoke.,Signal #c6f432,,2.40,5.00,20,,pair,,
